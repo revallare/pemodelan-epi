@@ -1,0 +1,148 @@
+project:
+  name: "MEASLES-MATHEMATICAL-MODELLING"
+  title: "Mathematical Modelling of Measles Transmission in Indonesia"
+  region: "Indonesia"
+  communication_language: "Indonesian"
+  manuscript_language: "English"
+
+environment:
+  language: "Python"
+  requirements_file: "requirements.txt"
+  auto_install_packages: false
+
+workflow:
+  approval_gate_mandatory: true
+  current_stage: "NOT_STARTED"
+  current_approval_status: "N/A"
+  next_unlocked_stage: "STAGE_1A_LITERATURE_REVIEW_PROTOCOL"
+  recognized_commands:
+    - "APPROVE"
+    - "REVISE"
+    - "DISCUSS"
+    - "REANALYZE"
+    - "REJECT"
+  valid_approval_statuses:
+    - "PENDING APPROVAL"
+    - "APPROVED"
+    - "REVISION REQUIRED"
+    - "REJECTED"
+  workflows_directory: ".agents/workflows"
+  available_workflows:
+    start_research: ".agents/workflows/start-research.md"
+    run_stage: ".agents/workflows/run-stage.md"
+    approve_stage: ".agents/workflows/approve-stage.md"
+    revise_stage: ".agents/workflows/revise-stage.md"
+    discuss_stage: ".agents/workflows/discuss-stage.md"
+    reanalyze_stage: ".agents/workflows/reanalyze-stage.md"
+    reject_stage: ".agents/workflows/reject-stage.md"
+
+directories:
+  source_data:
+    root: "00_SOURCE_DATA"
+    read_only: true
+    literature: "00_SOURCE_DATA/literature"
+    measles_cases: "00_SOURCE_DATA/measles_cases"
+    population: "00_SOURCE_DATA/population"
+    immunization: "00_SOURCE_DATA/immunization"
+    supplementary_360_indonesia:
+      path: "00_SOURCE_DATA/360_Indonesia"
+      classification: "supplementary"
+      review_status: "unreviewed"
+      research_relevance: "PENDING DATA AUDIT"
+      read_only: true
+  literature_review: "01_LITERATURE_REVIEW"
+  data_audit:
+    root: "02_DATA_AUDIT"
+    processed_data: "02_DATA_AUDIT/processed_data"
+  eda:
+    root: "03_EDA"
+    notebooks: "03_EDA/notebooks"
+    figures: "03_EDA/figures"
+  mathematical_model: "04_MATHEMATICAL_MODEL"
+  computational:
+    root: "05_COMPUTATIONAL"
+    src: "05_COMPUTATIONAL/src"
+    notebooks: "05_COMPUTATIONAL/notebooks"
+    results: "05_COMPUTATIONAL/results"
+  validation: "06_VALIDATION"
+  discussion: "07_DISCUSSION"
+  manuscript:
+    root: "08_MANUSCRIPT"
+    figures: "08_MANUSCRIPT/figures"
+    references: "08_MANUSCRIPT/references"
+  research_log:
+    root: "09_RESEARCH_LOG"
+    progress: "09_RESEARCH_LOG/progress.md"
+    approval_history: "09_RESEARCH_LOG/approval_history.md"
+    decisions: "09_RESEARCH_LOG/decisions.md"
+    configuration_check: "09_RESEARCH_LOG/configuration_check.md"
+    configuration_refinement_report: "09_RESEARCH_LOG/configuration_refinement_report.md"
+
+stages:
+  stage_1a_literature_review_protocol:
+    name: "STAGE 1A — LITERATURE REVIEW PROTOCOL"
+    parent_stage: "STAGE 1 — LITERATURE REVIEW"
+    folder: "01_LITERATURE_REVIEW"
+    expected_report: "01_LITERATURE_REVIEW/review_protocol.md"
+    status: "NOT_STARTED"
+    unlocked: true
+    requires_approved: null
+    unlocks_on_approval: "stage_1b_full_literature_review"
+  stage_1b_full_literature_review:
+    name: "STAGE 1B — FULL LITERATURE REVIEW"
+    parent_stage: "STAGE 1 — LITERATURE REVIEW"
+    folder: "01_LITERATURE_REVIEW"
+    expected_report: "01_LITERATURE_REVIEW/stage_1_report.md"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_1a_literature_review_protocol"
+    unlocks_on_approval: "stage_2_data_audit"
+  stage_2_data_audit:
+    name: "STAGE 2 — DATA AUDIT"
+    folder: "02_DATA_AUDIT"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_1b_full_literature_review"
+    unlocks_on_approval: "stage_3_eda"
+  stage_3_eda:
+    name: "STAGE 3 — EXPLORATORY DATA ANALYSIS"
+    folder: "03_EDA"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_2_data_audit"
+    unlocks_on_approval: "stage_4_mathematical_model"
+  stage_4_mathematical_model:
+    name: "STAGE 4 — MATHEMATICAL MODEL DEVELOPMENT"
+    folder: "04_MATHEMATICAL_MODEL"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_3_eda"
+    unlocks_on_approval: "stage_5_computational"
+  stage_5_computational:
+    name: "STAGE 5 — COMPUTATIONAL IMPLEMENTATION"
+    folder: "05_COMPUTATIONAL"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_4_mathematical_model"
+    unlocks_on_approval: "stage_6_validation"
+  stage_6_validation:
+    name: "STAGE 6 — VALIDATION AND SENSITIVITY ANALYSIS"
+    folder: "06_VALIDATION"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_5_computational"
+    unlocks_on_approval: "stage_7_discussion"
+  stage_7_discussion:
+    name: "STAGE 7 — DISCUSSION"
+    folder: "07_DISCUSSION"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_6_validation"
+    unlocks_on_approval: "stage_8_manuscript"
+  stage_8_manuscript:
+    name: "STAGE 8 — MANUSCRIPT DEVELOPMENT"
+    folder: "08_MANUSCRIPT"
+    status: "LOCKED"
+    unlocked: false
+    requires_approved: "stage_7_discussion"
+    unlocks_on_approval: null

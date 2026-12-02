@@ -1,0 +1,3 @@
+IND_UUID,IND_NAME,DIM_GEO_CODE_TYPE,DIM_GEO_CODE_M49,GEO_NAME_SHORT,DIM_TIME_TYPE,DIM_TIME,Sex,Age,RATE_PER_100_N,RATE_PER_100_NL,RATE_PER_100_NU
+F8524F2,Intimate partner violence prevalence among ever partnered women in the previous 12 months (%),COUNTRY,360,Indonesia,YEAR,2023,Female,15 plus years,3.1,2.1,4.4
+F8524F2,Intimate partner violence prevalence among ever partnered women in the previous 12 months (%),COUNTRY,360,Indonesia,YEAR,2023,Female,15 to 49 years,3.6,2.5,5.1

@@ -1,0 +1,5 @@
+IND_UUID,IND_NAME,DIM_GEO_CODE_TYPE,DIM_GEO_CODE_M49,GEO_NAME_SHORT,DIM_TIME_TYPE,DIM_TIME,Age,RATE_PER_100_N,RATE_PER_100_NL,RATE_PER_100_NU
+F513188,Hepatitis B surface antigen (HBsAg) in children (under 5),COUNTRY,360,Indonesia,YEAR,2015,0 to 4 years,1.1,0.7,1.6
+F513188,Hepatitis B surface antigen (HBsAg) in children (under 5),COUNTRY,360,Indonesia,YEAR,2015,Total years,2.4,1.8,3.1
+F513188,Hepatitis B surface antigen (HBsAg) in children (under 5),COUNTRY,360,Indonesia,YEAR,2020,0 to 4 years,1.3,1.14,1.49
+F513188,Hepatitis B surface antigen (HBsAg) in children (under 5),COUNTRY,360,Indonesia,YEAR,2020,Total years,6.07,5.56,6.69
