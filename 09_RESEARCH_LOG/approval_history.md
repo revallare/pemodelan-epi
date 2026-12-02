@@ -14,4 +14,4 @@ Record every researcher gate command and decision for each research stage.
 
 | Date | Stage | Command / Decision | Resulting Stage Status | Researcher Notes | Next Unlocked Stage |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| — | — | — | — | *(No stage gate decisions recorded yet)* | — |
+| 2026-12-02 | Stage 1A — Literature Review Protocol | `APPROVE` | `APPROVED` | Peneliti menyetujui protokol tinjauan pustaka dengan 4 keputusan: (1) pencarian suplementer terarah diaktifkan; (2) tidak ada PDF berbayar lokal, fokus teks penuh Open Access (artikel paywalled dicatat transparan); (3) model fraksional murni tanpa kalibrasi data nyata dieksklusi dari matriks inti; (4) target 25–40 artikel inti berteks penuh lintas tema T1–T5 disetujui. | `STAGE_1B_FULL_LITERATURE_REVIEW` (Stage 2–8 tetap `LOCKED`) |

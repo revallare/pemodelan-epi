@@ -3,9 +3,9 @@
 ## Project Status
 
 - **Project**: Mathematical Modelling of Measles Transmission in Indonesia (`MEASLES-MATHEMATICAL-MODELLING`)
-- **Current Stage**: `NOT_STARTED` (Ready for Stage 1A — Literature Review Protocol)
-- **Current Approval Status**: `N/A`
-- **Next Unlocked Stage**: `STAGE_1A_LITERATURE_REVIEW_PROTOCOL`
+- **Current Stage**: `STAGE_1B_FULL_LITERATURE_REVIEW` (Stage 1B — Full Literature Review)
+- **Current Approval Status**: `PENDING APPROVAL`
+- **Next Unlocked Stage**: `None (Awaiting explicit approval of Stage 1B; Stage 2–8 remain LOCKED)`
 
 ## Recognized Approval Gate Commands & Statuses
 
@@ -21,8 +21,8 @@
 
 | Stage | Name | Status | Unlocks on Approval | Report Path | Last Updated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| Stage 1A | Literature Review Protocol | NOT STARTED (Unlocked) | Stage 1B | — | 2026-12-02 |
-| Stage 1B | Full Literature Review | LOCKED | Stage 2 | — | 2026-12-02 |
+| Stage 1A | Literature Review Protocol | APPROVED | Stage 1B | `01_LITERATURE_REVIEW/review_protocol.md` | 2026-12-02 |
+| Stage 1B | Full Literature Review | PENDING APPROVAL | Stage 2 | `01_LITERATURE_REVIEW/stage_1_report.md` | 2026-12-02 |
 | Stage 2 | Data Audit | LOCKED | Stage 3 | — | 2026-12-02 |
 | Stage 3 | Exploratory Data Analysis | LOCKED | Stage 4 | — | 2026-12-02 |
 | Stage 4 | Mathematical Model Development | LOCKED | Stage 5 | — | 2026-12-02 |
@@ -36,3 +36,6 @@
 - Project directory structure organized and initialized.
 - **2026-12-02**: Configuration verification completed (`09_RESEARCH_LOG/configuration_check.md`).
 - **2026-12-02**: Configuration refinement completed (`09_RESEARCH_LOG/configuration_refinement_report.md`): Stage 1 split into Stage 1A (Protocol) and Stage 1B (Full Literature Review); `00_SOURCE_DATA/360_Indonesia` registered as supplementary unreviewed data (`PENDING DATA AUDIT`); `02_DATA_AUDIT/processed_data/` created and registered; `requirements.txt` created; workflows completed (`run-stage`, `discuss-stage`, `reanalyze-stage`, `reject-stage`); logs synchronized. All research stages remain unstarted and Stage 2–8 remain `LOCKED`.
+- **2026-12-02**: Configuration refinement explicitly approved by researcher. Executed **Stage 1A — Literature Review Protocol** (read-only inventory of 3 Scopus `.bibtex` files = 224 raw / 203 unique records; drafted 10-section protocol report at `01_LITERATURE_REVIEW/review_protocol.md`). Stage 1A set to `PENDING APPROVAL`. Stage 1B and Stages 2–8 remain `LOCKED`.
+- **2026-12-02**: Researcher issued `APPROVE` for **Stage 1A — Literature Review Protocol** along with 4 protocol decisions (`DEC-001` to `DEC-004`). Recorded approval in `09_RESEARCH_LOG/approval_history.md` and `09_RESEARCH_LOG/decisions.md`. Unlocked **Stage 1B — Full Literature Review** ONLY; Stage 2–8 remain `LOCKED`. Waiting for separate explicit researcher command to execute Stage 1B.
+- **2026-12-02**: Researcher authorized **Stage 1B — Full Literature Review**. Screened 236 records (224 local Scopus BibTeX -> 203 unique + 12 targeted supplementary per `DEC-001`) in `01_LITERATURE_REVIEW/screening_log.csv`; compiled 18-column `01_LITERATURE_REVIEW/literature_matrix.csv` (40 verified OA core studies per `DEC-002`/`DEC-003`/`DEC-004` + 2 official WHO technical references); authored 10-section `01_LITERATURE_REVIEW/stage_1_report.md`. Set Stage 1B to `PENDING APPROVAL`; Stage 2–8 remain `LOCKED`.

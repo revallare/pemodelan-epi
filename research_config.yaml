@@ -12,9 +12,9 @@ environment:
 
 workflow:
   approval_gate_mandatory: true
-  current_stage: "NOT_STARTED"
-  current_approval_status: "N/A"
-  next_unlocked_stage: "STAGE_1A_LITERATURE_REVIEW_PROTOCOL"
+  current_stage: "STAGE_1B_FULL_LITERATURE_REVIEW"
+  current_approval_status: "PENDING APPROVAL"
+  next_unlocked_stage: null
   recognized_commands:
     - "APPROVE"
     - "REVISE"
@@ -84,7 +84,7 @@ stages:
     parent_stage: "STAGE 1 — LITERATURE REVIEW"
     folder: "01_LITERATURE_REVIEW"
     expected_report: "01_LITERATURE_REVIEW/review_protocol.md"
-    status: "NOT_STARTED"
+    status: "APPROVED"
     unlocked: true
     requires_approved: null
     unlocks_on_approval: "stage_1b_full_literature_review"
@@ -93,8 +93,8 @@ stages:
     parent_stage: "STAGE 1 — LITERATURE REVIEW"
     folder: "01_LITERATURE_REVIEW"
     expected_report: "01_LITERATURE_REVIEW/stage_1_report.md"
-    status: "LOCKED"
-    unlocked: false
+    status: "PENDING APPROVAL"
+    unlocked: true
     requires_approved: "stage_1a_literature_review_protocol"
     unlocks_on_approval: "stage_2_data_audit"
   stage_2_data_audit:
