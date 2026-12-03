@@ -1,0 +1,176 @@
+year,source_file,source_page,province_raw,province_standard,geo_level,age_lt1_vax,age_lt1_total,age_1_4_vax,age_1_4_total,age_5_9_vax,age_5_9_total,age_10_14_vax,age_10_14_total,age_gt14_vax,age_gt14_total,age_unknown_vax,age_unknown_total,total_vaccinated,total_cases,pct_vaccinated_pdf
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Aceh,Aceh,PROVINCE,13,52,71,182,85,204,30,83,13,75,,,212,596,35.57
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sumatera Utara,Sumatera Utara,PROVINCE,0,19,11,88,26,92,6,25,3,8,,,46,232,19.83
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sumatera Barat,Sumatera Barat,PROVINCE,3,7,10,24,68,96,55,70,37,81,,,173,278,62.23
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Riau,Riau,PROVINCE,13,55,89,140,200,280,93,143,70,142,,,465,760,61.18
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Jambi,Jambi,PROVINCE,21,56,127,149,181,232,123,167,105,216,,,557,820,67.93
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sumatera Selatan,Sumatera Selatan,PROVINCE,4,15,30,65,26,52,23,42,19,29,,,102,203,50.25
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Bengkulu,Bengkulu,PROVINCE,1,2,11,15,40,43,38,41,32,47,,,122,148,82.43
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Lampung,Lampung,PROVINCE,7,21,46,69,84,130,52,100,45,88,,,234,408,57.35
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kep. Bangka Belitung,Kepulauan Bangka Belitung,PROVINCE,3,5,10,15,15,19,7,11,6,11,,,41,61,67.21
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kepulauan Riau,Kepulauan Riau,PROVINCE,5,28,61,87,140,172,89,96,55,88,,,350,471,74.31
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,DKI Jakarta,DKI Jakarta,PROVINCE,47,217,236,352,253,375,73,111,70,141,,,679,1196,56.77
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Jawa Barat,Jawa Barat,PROVINCE,23,142,106,389,69,262,45,109,35,165,,,278,1067,26.05
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Jawa Tengah,Jawa Tengah,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,DI Yogyakarta,DI Yogyakarta,PROVINCE,104,272,243,356,290,408,267,350,419,800,,,1323,2186,60.52
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Jawa Timur,Jawa Timur,PROVINCE,41,264,369,816,585,1196,237,587,145,684,,,1377,3547,38.82
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Banten,Banten,PROVINCE,0,24,12,44,12,74,0,64,1,38,,,25,244,10.25
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Bali,Bali,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Nusa Tenggara Barat,Nusa Tenggara Barat,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Nusa Tenggara Timur,Nusa Tenggara Timur,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kalimantan Barat,Kalimantan Barat,PROVINCE,1,9,13,38,45,88,36,80,22,83,,,117,298,39.26
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kalimantan Tengah,Kalimantan Tengah,PROVINCE,5,52,55,152,55,191,23,81,7,93,,,145,569,25.48
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kalimantan Selatan,Kalimantan Selatan,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kalimantan Timur,Kalimantan Timur,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Kalimantan Utara,Kalimantan Utara,PROVINCE,2,6,15,23,16,20,15,25,3,15,,,51,89,57.3
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sulawesi Utara,Sulawesi Utara,PROVINCE,0,2,4,12,5,13,7,13,4,7,,,20,47,42.55
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sulawesi Tengah,Sulawesi Tengah,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sulawesi Selatan,Sulawesi Selatan,PROVINCE,8,46,72,150,90,197,60,130,42,139,,,272,662,41.09
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sulawesi Tenggara,Sulawesi Tenggara,PROVINCE,0,9,10,30,12,57,7,42,13,79,,,42,217,19.35
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Gorontalo,Gorontalo,PROVINCE,0,0,0,8,1,13,0,19,0,5,,,1,45,2.22
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Sulawesi Barat,Sulawesi Barat,PROVINCE,0,1,0,0,1,3,0,2,0,7,,,1,13,7.69
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Maluku,Maluku,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Maluku Utara,Maluku Utara,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Papua Barat,Papua Barat,PROVINCE,0,0,0,0,0,0,0,0,0,0,,,0,0,0.0
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Papua,Papua,PROVINCE,6,164,70,506,60,189,22,55,8,33,,,166,947,17.53
+2017,Profil-Kesehatan-Indonesia-2017.pdf,458,Indonesia,Indonesia,NATIONAL,307,1468,1671,3710,2359,4406,1308,2446,1154,3074,,,6799,15104,45.01
+2018,profil-kesehatan-indonesia-2018.pdf,511,Aceh,Aceh,PROVINCE,0,62,3,310,12,499,8,238,12,179,0.0,331.0,35,1619,2.16
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sumatera Utara,Sumatera Utara,PROVINCE,0,12,10,55,11,51,6,18,3,6,0.0,2.0,30,144,20.83
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sumatera Barat,Sumatera Barat,PROVINCE,3,18,12,25,37,61,28,56,8,45,0.0,0.0,88,205,42.93
+2018,profil-kesehatan-indonesia-2018.pdf,511,Riau,Riau,PROVINCE,2,10,14,34,37,65,18,22,17,29,0.0,0.0,88,160,55.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Jambi,Jambi,PROVINCE,4,21,4,36,23,96,28,61,9,55,4.0,22.0,72,291,24.74
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sumatera Selatan,Sumatera Selatan,PROVINCE,10,79,68,189,47,142,22,48,13,47,10.0,0.0,170,505,33.66
+2018,profil-kesehatan-indonesia-2018.pdf,511,Bengkulu,Bengkulu,PROVINCE,1,3,4,6,21,27,23,28,18,28,0.0,0.0,67,92,72.83
+2018,profil-kesehatan-indonesia-2018.pdf,511,Lampung,Lampung,PROVINCE,8,38,84,106,65,100,39,55,18,43,1.0,4.0,215,346,62.14
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kep. Bangka Belitung,Kepulauan Bangka Belitung,PROVINCE,0,5,4,16,2,12,3,9,4,7,0.0,12.0,13,61,21.31
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kepulauan Riau,Kepulauan Riau,PROVINCE,0,7,4,15,17,30,12,18,11,18,0.0,0.0,44,88,50.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,DKI Jakarta,DKI Jakarta,PROVINCE,23,124,74,124,20,59,9,18,7,34,2.0,219.0,135,578,23.36
+2018,profil-kesehatan-indonesia-2018.pdf,511,Jawa Barat,Jawa Barat,PROVINCE,5,46,14,64,7,45,6,42,5,46,0.0,11.0,37,254,14.57
+2018,profil-kesehatan-indonesia-2018.pdf,511,Jawa Tengah,Jawa Tengah,PROVINCE,1,45,10,102,7,143,7,55,0,124,0.0,4.0,25,473,5.29
+2018,profil-kesehatan-indonesia-2018.pdf,511,DI Yogyakarta,DI Yogyakarta,PROVINCE,0,96,0,144,0,91,0,65,0,149,0.0,1.0,0,546,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Jawa Timur,Jawa Timur,PROVINCE,0,47,3,94,4,98,2,56,9,99,0.0,7.0,18,401,4.49
+2018,profil-kesehatan-indonesia-2018.pdf,511,Banten,Banten,PROVINCE,0,16,0,13,0,9,0,8,0,3,0.0,0.0,0,49,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Bali,Bali,PROVINCE,0,3,0,21,0,72,0,76,0,78,0.0,1.0,0,251,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Nusa Tenggara Barat,Nusa Tenggara Barat,PROVINCE,1,14,4,30,5,41,2,30,6,58,0.0,28.0,18,201,8.96
+2018,profil-kesehatan-indonesia-2018.pdf,511,Nusa Tenggara Timur,Nusa Tenggara Timur,PROVINCE,0,3,0,12,0,14,0,13,0,11,0.0,6.0,0,59,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kalimantan Barat,Kalimantan Barat,PROVINCE,0,0,1,17,3,24,6,32,2,45,0.0,4.0,12,122,9.84
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kalimantan Tengah,Kalimantan Tengah,PROVINCE,0,1,0,9,0,13,0,11,0,13,0.0,12.0,0,59,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kalimantan Selatan,Kalimantan Selatan,PROVINCE,2,16,31,44,64,95,57,144,47,167,3.0,14.0,204,480,42.5
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kalimantan Timur,Kalimantan Timur,PROVINCE,2,41,13,70,14,69,4,24,3,62,0.0,32.0,36,298,12.08
+2018,profil-kesehatan-indonesia-2018.pdf,511,Kalimantan Utara,Kalimantan Utara,PROVINCE,8,31,28,33,37,41,27,29,18,35,0.0,0.0,118,169,69.82
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sulawesi Utara,Sulawesi Utara,PROVINCE,0,1,1,3,6,7,1,7,3,4,0.0,0.0,11,22,50.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sulawesi Tengah,Sulawesi Tengah,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sulawesi Selatan,Sulawesi Selatan,PROVINCE,0,25,13,58,25,81,26,79,26,87,0.0,0.0,90,330,27.27
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sulawesi Tenggara,Sulawesi Tenggara,PROVINCE,0,2,0,7,0,13,0,5,0,11,0.0,0.0,0,38,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Gorontalo,Gorontalo,PROVINCE,0,0,1,3,0,2,2,10,0,6,0.0,0.0,3,21,14.29
+2018,profil-kesehatan-indonesia-2018.pdf,511,Sulawesi Barat,Sulawesi Barat,PROVINCE,0,27,0,33,9,28,3,46,0,24,0.0,0.0,12,158,7.59
+2018,profil-kesehatan-indonesia-2018.pdf,511,Maluku,Maluku,PROVINCE,0,1,0,7,0,6,0,2,0,0,0.0,0.0,0,16,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Maluku Utara,Maluku Utara,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,
+2018,profil-kesehatan-indonesia-2018.pdf,511,Papua Barat,Papua Barat,PROVINCE,0,0,0,0,0,0,0,2,0,0,0.0,0.0,0,2,0.0
+2018,profil-kesehatan-indonesia-2018.pdf,511,Papua,Papua,PROVINCE,6,62,25,189,15,100,10,26,2,14,0.0,0.0,58,391,14.83
+2018,profil-kesehatan-indonesia-2018.pdf,511,Indonesia,Indonesia,NATIONAL,76,856,425,1869,488,2134,349,1333,241,1527,20.0,710.0,1599,8429,18.97
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Aceh,Aceh,PROVINCE,24,40,45,260,19,313,9,123,15,170,3.0,66.0,115,972,11.83
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sumatera Utara,Sumatera Utara,PROVINCE,0,0,0,1,0,7,0,3,0,4,0.0,0.0,0,15,0.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sumatera Barat,Sumatera Barat,PROVINCE,8,8,18,26,20,30,10,18,23,41,0.0,1.0,79,124,63.71
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Riau,Riau,PROVINCE,9,9,14,23,12,31,5,17,7,20,0.0,6.0,47,106,44.34
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Jambi,Jambi,PROVINCE,10,10,19,32,17,40,11,27,14,38,0.0,4.0,71,151,47.02
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sumatera Selatan,Sumatera Selatan,PROVINCE,99,105,209,265,99,150,30,61,38,56,15.0,16.0,490,653,75.04
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Bengkulu,Bengkulu,PROVINCE,1,1,3,3,1,2,1,1,1,1,0.0,0.0,7,8,87.5
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Lampung,Lampung,PROVINCE,15,23,33,86,12,89,5,36,1,29,0.0,1.0,66,264,25.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kep. Bangka Belitung,Kepulauan Bangka Belitung,PROVINCE,9,12,13,19,6,29,1,3,4,8,0.0,2.0,33,73,45.21
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kepulauan Riau,Kepulauan Riau,PROVINCE,2,2,10,13,12,12,2,2,6,7,0.0,0.0,32,36,88.89
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,DKI Jakarta,DKI Jakarta,PROVINCE,310,332,320,505,122,282,40,102,50,135,1.0,18.0,843,1374,61.35
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Jawa Barat,Jawa Barat,PROVINCE,123,126,116,163,80,145,48,74,76,165,0.0,2.0,443,675,65.63
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Jawa Tengah,Jawa Tengah,PROVINCE,187,187,200,363,90,375,34,213,20,419,0.0,5.0,531,1562,33.99
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,DI Yogyakarta,DI Yogyakarta,PROVINCE,112,112,136,213,31,167,11,76,6,152,0.0,5.0,296,725,40.83
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Jawa Timur,Jawa Timur,PROVINCE,105,122,55,194,3,142,3,105,1,123,0.0,37.0,167,723,23.1
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Banten,Banten,PROVINCE,37,37,41,52,11,24,1,9,14,28,0.0,0.0,104,150,69.33
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Bali,Bali,PROVINCE,8,9,11,17,5,12,0,3,3,15,0.0,0.0,27,56,48.21
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Nusa Tenggara Barat,Nusa Tenggara Barat,PROVINCE,0,0,0,0,0,2,0,1,0,1,0.0,2.0,0,6,0.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Nusa Tenggara Timur,Nusa Tenggara Timur,PROVINCE,1,1,0,0,0,1,0,0,0,6,0.0,0.0,1,8,12.5
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kalimantan Barat,Kalimantan Barat,PROVINCE,17,19,31,37,19,28,7,9,2,38,2.0,16.0,78,147,53.06
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kalimantan Tengah,Kalimantan Tengah,PROVINCE,1,1,0,0,0,0,0,1,0,3,0.0,0.0,1,5,20.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kalimantan Selatan,Kalimantan Selatan,PROVINCE,8,12,13,35,0,32,0,23,0,29,0.0,2.0,21,133,15.79
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kalimantan Timur,Kalimantan Timur,PROVINCE,17,23,11,35,4,34,3,16,1,28,0.0,4.0,36,140,25.71
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Kalimantan Utara,Kalimantan Utara,PROVINCE,21,21,32,35,12,20,5,6,7,8,0.0,0.0,77,90,85.56
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sulawesi Utara,Sulawesi Utara,PROVINCE,0,0,2,9,0,3,0,2,0,5,0.0,1.0,2,20,10.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sulawesi Tengah,Sulawesi Tengah,PROVINCE,17,17,29,38,13,20,15,21,21,31,0.0,6.0,95,133,71.43
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sulawesi Selatan,Sulawesi Selatan,PROVINCE,52,54,58,108,27,45,36,49,28,54,0.0,0.0,201,310,64.84
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sulawesi Tenggara,Sulawesi Tenggara,PROVINCE,4,4,8,13,5,9,2,4,0,2,0.0,0.0,19,32,59.38
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Gorontalo,Gorontalo,PROVINCE,0,0,0,1,0,5,0,5,0,5,0.0,0.0,0,16,0.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Sulawesi Barat,Sulawesi Barat,PROVINCE,1,2,2,4,0,6,0,3,0,14,0.0,0.0,3,29,10.34
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Maluku,Maluku,PROVINCE,0,0,0,2,0,1,0,0,0,0,0.0,0.0,0,3,0.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Maluku Utara,Maluku Utara,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0.0
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Papua Barat,Papua Barat,PROVINCE,8,8,8,8,0,0,1,1,0,1,0.0,0.0,17,18,94.44
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Papua,Papua,PROVINCE,16,16,22,22,8,9,5,5,9,10,0.0,0.0,60,62,96.77
+2019,Profil-Kesehatan-Indonesia-2019.pdf,446,Indonesia,Indonesia,NATIONAL,1222,1313,1459,2582,628,2065,285,1019,347,1646,21.0,194.0,3962,8819,44.93
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Aceh,Aceh,PROVINCE,5,5,46,72,36,77,11,30,14,46,0.0,3.0,112,233,48.07
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sumatera Utara,Sumatera Utara,PROVINCE,0,0,1,3,0,7,0,2,0,0,0.0,7.0,1,19,5.26
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sumatera Barat,Sumatera Barat,PROVINCE,7,7,18,19,22,22,7,8,25,28,0.0,0.0,79,84,94.05
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Riau,Riau,PROVINCE,1,1,1,3,0,4,0,2,0,3,1.0,4.0,3,17,17.65
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Jambi,Jambi,PROVINCE,6,6,14,16,2,12,1,7,2,8,0.0,0.0,25,49,51.02
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sumatera Selatan,Sumatera Selatan,PROVINCE,21,21,29,34,19,22,10,10,14,16,0.0,0.0,93,103,90.29
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Bengkulu,Bengkulu,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Lampung,Lampung,PROVINCE,5,5,16,32,0,31,0,14,0,24,0.0,5.0,21,111,18.92
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kep. Bangka Belitung,Kepulauan Bangka Belitung,PROVINCE,9,9,15,16,4,7,3,4,5,11,0.0,0.0,36,47,76.6
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kepulauan Riau,Kepulauan Riau,PROVINCE,2,2,1,1,1,3,0,0,1,1,0.0,0.0,5,7,71.43
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Jakarta,DKI Jakarta,PROVINCE,94,108,81,151,0,78,1,63,1,182,0.0,14.0,177,596,29.7
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Jawa Barat,Jawa Barat,PROVINCE,21,23,37,53,23,54,20,32,30,156,0.0,5.0,131,323,40.56
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Jawa Tengah,Jawa Tengah,PROVINCE,77,80,116,169,31,138,31,90,91,201,0.0,2.0,346,680,50.88
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,DI Yogyakarta,DI Yogyakarta,PROVINCE,64,65,62,90,12,84,11,62,28,107,0.0,0.0,177,408,43.38
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Jawa Timur,Jawa Timur,PROVINCE,52,52,52,63,23,34,10,20,16,47,0.0,0.0,153,216,70.83
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Banten,Banten,PROVINCE,4,5,7,17,0,19,0,6,0,19,0.0,0.0,11,66,16.67
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Bali,Bali,PROVINCE,0,0,9,9,9,9,5,5,8,14,0.0,0.0,31,37,83.78
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Nusa Tenggara Barat,Nusa Tenggara Barat,PROVINCE,0,0,0,1,0,0,0,0,0,0,0.0,0.0,0,1,0.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Nusa Tenggara Timur,Nusa Tenggara Timur,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kalimantan Barat,Kalimantan Barat,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kalimantan Tengah,Kalimantan Tengah,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kalimantan Selatan,Kalimantan Selatan,PROVINCE,4,5,7,13,0,19,0,7,0,22,0.0,2.0,11,68,16.18
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kalimantan Timur,Kalimantan Timur,PROVINCE,7,8,6,13,0,11,0,5,0,4,0.0,4.0,13,45,28.89
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Kalimantan Utara,Kalimantan Utara,PROVINCE,2,3,0,1,0,2,0,0,0,0,0.0,0.0,2,6,33.33
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sulawesi Utara,Sulawesi Utara,PROVINCE,3,3,1,3,4,4,4,10,3,14,0.0,0.0,15,34,44.12
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sulawesi Tengah,Sulawesi Tengah,PROVINCE,1,1,1,2,0,0,0,1,0,1,0.0,0.0,2,5,40.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sulawesi Selatan,Sulawesi Selatan,PROVINCE,26,26,40,44,16,20,8,11,12,28,0.0,0.0,102,129,79.07
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sulawesi Tenggara,Sulawesi Tenggara,PROVINCE,5,5,11,13,2,3,0,0,0,0,0.0,0.0,18,21,85.71
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Gorontalo,Gorontalo,PROVINCE,0,0,0,0,0,0,0,0,0,1,0.0,0.0,0,1,0.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Sulawesi Barat,Sulawesi Barat,PROVINCE,0,0,0,1,0,0,0,0,0,5,0.0,0.0,0,6,0.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Maluku,Maluku,PROVINCE,1,1,0,0,0,0,0,0,0,0,0.0,0.0,1,1,100.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Maluku Utara,Maluku Utara,PROVINCE,12,12,8,8,6,6,1,1,1,1,0.0,0.0,28,28,100.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Papua Barat,Papua Barat,PROVINCE,3,3,3,3,4,4,0,0,0,0,0.0,0.0,10,10,100.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Papua,Papua,PROVINCE,9,9,11,11,2,2,1,1,8,8,0.0,0.0,31,31,100.0
+2020,Profil-Kesehatan-Indonesia-2020.pdf,446,Indonesia,Indonesia,NATIONAL,441,465,593,861,216,672,124,391,259,947,1.0,46.0,1634,3382,48.31
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Aceh,Aceh,PROVINCE,0,11,0,23,0,23,0,12,0,10,0.0,0.0,0,79,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sumatera Utara,Sumatera Utara,PROVINCE,0,0,0,0,0,1,0,0,0,0,0.0,0.0,0,1,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sumatera Barat,Sumatera Barat,PROVINCE,1,4,0,7,4,7,0,5,3,21,0.0,0.0,8,44,18.18
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Riau,Riau,PROVINCE,0,6,0,2,0,0,0,1,0,2,0.0,0.0,0,11,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Jambi,Jambi,PROVINCE,0,9,0,7,4,4,1,4,0,10,0.0,0.0,5,34,14.71
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sumatera Selatan,Sumatera Selatan,PROVINCE,1,5,8,25,9,13,5,6,12,16,0.0,0.0,35,65,53.85
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Bengkulu,Bengkulu,PROVINCE,0,8,0,6,0,1,0,2,0,11,0.0,0.0,0,28,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Lampung,Lampung,PROVINCE,0,9,0,54,0,30,0,17,0,18,0.0,0.0,0,128,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kep. Bangka Belitung,Kepulauan Bangka Belitung,PROVINCE,0,3,3,13,10,14,5,9,0,1,0.0,0.0,18,40,45.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kepulauan Riau,Kepulauan Riau,PROVINCE,0,1,0,0,0,0,0,2,0,2,0.0,0.0,0,5,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Jakarta,DKI Jakarta,PROVINCE,27,110,26,173,14,79,8,31,7,95,0.0,0.0,82,488,16.8
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Jawa Barat,Jawa Barat,PROVINCE,8,29,10,38,14,36,9,18,27,93,0.0,0.0,68,214,31.78
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Jawa Tengah,Jawa Tengah,PROVINCE,16,55,9,104,16,95,6,61,11,178,0.0,0.0,58,493,11.76
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,DI Yogyakarta,DI Yogyakarta,PROVINCE,2,23,3,42,2,19,0,8,1,65,0.0,0.0,8,157,5.1
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Jawa Timur,Jawa Timur,PROVINCE,10,54,46,116,49,73,21,39,34,84,0.0,0.0,160,366,43.72
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Banten,Banten,PROVINCE,0,8,0,28,0,16,0,12,0,29,0.0,0.0,0,93,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Bali,Bali,PROVINCE,1,6,9,14,11,12,3,3,18,62,0.0,0.0,42,97,43.3
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Nusa Tenggara Barat,Nusa Tenggara Barat,PROVINCE,0,0,0,1,0,0,0,0,0,0,0.0,0.0,0,1,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Nusa Tenggara Timur,Nusa Tenggara Timur,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kalimantan Barat,Kalimantan Barat,PROVINCE,1,5,1,3,4,12,1,7,7,14,0.0,0.0,14,41,34.15
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kalimantan Tengah,Kalimantan Tengah,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kalimantan Selatan,Kalimantan Selatan,PROVINCE,0,14,0,7,0,4,0,2,0,1,0.0,0.0,0,28,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kalimantan Timur,Kalimantan Timur,PROVINCE,0,10,0,12,0,3,0,3,0,6,0.0,0.0,0,34,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Kalimantan Utara,Kalimantan Utara,PROVINCE,0,1,0,2,0,1,0,1,0,0,0.0,0.0,0,5,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sulawesi Utara,Sulawesi Utara,PROVINCE,2,4,3,8,8,11,21,22,6,9,0.0,0.0,40,54,74.07
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sulawesi Tengah,Sulawesi Tengah,PROVINCE,1,5,0,3,5,7,1,4,1,8,0.0,0.0,8,27,29.63
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sulawesi Selatan,Sulawesi Selatan,PROVINCE,2,14,1,29,5,22,12,20,10,37,0.0,0.0,30,122,24.59
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sulawesi Tenggara,Sulawesi Tenggara,PROVINCE,1,6,1,7,3,13,1,5,2,21,0.0,0.0,8,52,15.38
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Gorontalo,Gorontalo,PROVINCE,0,1,0,0,0,0,1,1,0,0,0.0,0.0,1,2,50.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Sulawesi Barat,Sulawesi Barat,PROVINCE,0,0,0,1,1,3,1,5,9,28,0.0,0.0,11,37,29.73
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Maluku,Maluku,PROVINCE,0,0,0,0,0,0,0,0,0,0,0.0,0.0,0,0,0.0
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Maluku Utara,Maluku Utara,PROVINCE,5,31,10,37,17,21,11,13,6,31,0.0,0.0,49,133,36.84
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Papua Barat,Papua Barat,PROVINCE,3,9,1,7,2,2,0,1,1,2,0.0,0.0,7,21,33.33
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Papua,Papua,PROVINCE,1,1,0,14,2,10,1,2,1,4,0.0,0.0,5,31,16.13
+2021,Profil-Kesehatan-Indonesia-2021.pdf,496,Indonesia,Indonesia,NATIONAL,82,442,131,783,180,532,108,316,156,858,0.0,0.0,657,2931,22.42

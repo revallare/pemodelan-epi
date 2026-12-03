@@ -1,0 +1,1179 @@
+{
+  "inventory": {
+    "total_source_files": 188,
+    "by_domain": {
+      "360_Indonesia": 168,
+      "population": 10,
+      "measles_cases": 5,
+      "literature": 3,
+      "immunization": 2
+    }
+  },
+  "population": {
+    "total_rows": 366,
+    "years": [
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+    ],
+    "file_checks": [
+      {
+        "year": 2017,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2017.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 35,
+        "footnote_rows": 0
+      },
+      {
+        "year": 2018,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2018.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 35,
+        "footnote_rows": 0
+      },
+      {
+        "year": 2019,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2019.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 35,
+        "footnote_rows": 3
+      },
+      {
+        "year": 2020,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Sex Ratio by Province, 2020.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 35,
+        "footnote_rows": 5
+      },
+      {
+        "year": 2021,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Sex Ratio by Province, 2021.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 35,
+        "footnote_rows": 6
+      },
+      {
+        "year": 2022,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2022.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 35,
+        "footnote_rows": 6
+      },
+      {
+        "year": 2023,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2023.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 39,
+        "footnote_rows": 2
+      },
+      {
+        "year": 2024,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2024.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 39,
+        "footnote_rows": 3
+      },
+      {
+        "year": 2025,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2025.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 39,
+        "footnote_rows": 5
+      },
+      {
+        "year": 2026,
+        "filename": "Population, Population Growth Rate, Percentage Distribution of Population, Population Density, and Population Sex Ratio by Province, 2026.csv",
+        "columns": [
+          "Provinsi",
+          "Population (Thousand)",
+          "Population Growth Rate",
+          "Percentage of Total Population",
+          "Population Density per sq.km (Km2)",
+          "Population Sex Ratio"
+        ],
+        "sex_ratio_col_name": "Population Sex Ratio",
+        "data_rows": 39,
+        "footnote_rows": 2
+      }
+    ],
+    "annual_reconciliation": [
+      {
+        "year": 2017,
+        "province_count": 34,
+        "national_reported_thousand": 261890.9,
+        "province_sum_thousand": 261890.9,
+        "diff_thousand": 0.0,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2018,
+        "province_count": 34,
+        "national_reported_thousand": 265015.3,
+        "province_sum_thousand": 265015.3,
+        "diff_thousand": -0.0,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2019,
+        "province_count": 34,
+        "national_reported_thousand": 268074.6,
+        "province_sum_thousand": 268074.3,
+        "diff_thousand": 0.3,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2020,
+        "province_count": 34,
+        "national_reported_thousand": 270203.9,
+        "province_sum_thousand": 270204.0,
+        "diff_thousand": -0.1,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {
+          "population_growth_rate_pct": 1
+        }
+      },
+      {
+        "year": 2021,
+        "province_count": 34,
+        "national_reported_thousand": 272682.5,
+        "province_sum_thousand": 272682.4,
+        "diff_thousand": 0.1,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2022,
+        "province_count": 34,
+        "national_reported_thousand": 275773.8,
+        "province_sum_thousand": 275774.0,
+        "diff_thousand": -0.2,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2023,
+        "province_count": 38,
+        "national_reported_thousand": 278696.2,
+        "province_sum_thousand": 278696.1,
+        "diff_thousand": 0.1,
+        "missing_population_provinces": [
+          "Papua Barat Daya",
+          "Papua Selatan",
+          "Papua Tengah",
+          "Papua Pegunungan"
+        ],
+        "missing_counts_by_col": {
+          "population_thousand": 4,
+          "population_growth_rate_pct": 4,
+          "pct_of_total_population": 4,
+          "population_density_per_km2": 4,
+          "population_sex_ratio": 4
+        }
+      },
+      {
+        "year": 2024,
+        "province_count": 38,
+        "national_reported_thousand": 281603.8,
+        "province_sum_thousand": 281603.9,
+        "diff_thousand": -0.1,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2025,
+        "province_count": 38,
+        "national_reported_thousand": 284438.8,
+        "province_sum_thousand": 284438.6,
+        "diff_thousand": 0.2,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      },
+      {
+        "year": 2026,
+        "province_count": 38,
+        "national_reported_thousand": 287198.4,
+        "province_sum_thousand": 287198.4,
+        "diff_thousand": 0.0,
+        "missing_population_provinces": [],
+        "missing_counts_by_col": {}
+      }
+    ],
+    "national_series": [
+      {
+        "year": 2017,
+        "population_thousand": 261890.9,
+        "population_growth_rate_pct": 1.34
+      },
+      {
+        "year": 2018,
+        "population_thousand": 265015.3,
+        "population_growth_rate_pct": 1.33
+      },
+      {
+        "year": 2019,
+        "population_thousand": 268074.6,
+        "population_growth_rate_pct": 1.31
+      },
+      {
+        "year": 2020,
+        "population_thousand": 270203.9,
+        "population_growth_rate_pct": 1.25
+      },
+      {
+        "year": 2021,
+        "population_thousand": 272682.5,
+        "population_growth_rate_pct": 1.22
+      },
+      {
+        "year": 2022,
+        "population_thousand": 275773.8,
+        "population_growth_rate_pct": 1.17
+      },
+      {
+        "year": 2023,
+        "population_thousand": 278696.2,
+        "population_growth_rate_pct": 1.13
+      },
+      {
+        "year": 2024,
+        "population_thousand": 281603.8,
+        "population_growth_rate_pct": 1.11
+      },
+      {
+        "year": 2025,
+        "population_thousand": 284438.8,
+        "population_growth_rate_pct": 1.09
+      },
+      {
+        "year": 2026,
+        "population_thousand": 287198.4,
+        "population_growth_rate_pct": 1.07
+      }
+    ]
+  },
+  "immunization_global_wuenic": {
+    "bb4567b_total_rows": 5106,
+    "bb4567b_unique_countries": 205,
+    "bb4567b_indicators": [
+      "MCV2"
+    ],
+    "bb4567b_year_range": [
+      2000,
+      2024
+    ],
+    "bb4567b_missing_per_col": {
+      "IND_ID": 0,
+      "IND_CODE": 0,
+      "IND_UUID": 0,
+      "IND_PER_CODE": 0,
+      "DIM_TIME": 0,
+      "DIM_TIME_TYPE": 0,
+      "DIM_GEO_CODE_M49": 0,
+      "DIM_GEO_CODE_TYPE": 0,
+      "DIM_PUBLISH_STATE_CODE": 0,
+      "IND_NAME": 0,
+      "GEO_NAME_SHORT": 0,
+      "RATE_PER_100_N": 0
+    },
+    "bb4567b_duplicates": 0,
+    "bb4567b_indonesia_rows": 25,
+    "wuenic_pdf_pages": 30,
+    "wuenic_revision": "2025 revision (July 7, 2026)",
+    "wuenic_vs_bb4567b_mcv2_diffs_2014_2024": {},
+    "wuenic_outliers_over_100": [
+      {
+        "year": 2022,
+        "antigen": "MCV1",
+        "administrative_reported_pct": 103.0
+      },
+      {
+        "year": 2022,
+        "antigen": "RCV1",
+        "administrative_reported_pct": 103.0
+      }
+    ]
+  },
+  "kemkes_profil_kesehatan": {
+    "monthly_row_sum_mismatches": [],
+    "monthly_province_vs_national_mismatches": [],
+    "cross_table_total_cases_mismatches": [
+      {
+        "year": 2018,
+        "province": "Bali",
+        "annual_table": 480,
+        "monthly_table": 251,
+        "age_vax_table": 251
+      },
+      {
+        "year": 2018,
+        "province": "Kalimantan Selatan",
+        "annual_table": 251,
+        "monthly_table": 480,
+        "age_vax_table": 480
+      },
+      {
+        "year": 2021,
+        "province": "DKI Jakarta",
+        "annual_table": 489,
+        "monthly_table": 488,
+        "age_vax_table": 488
+      },
+      {
+        "year": 2021,
+        "province": "Papua Barat",
+        "annual_table": 20,
+        "monthly_table": 21,
+        "age_vax_table": 21
+      }
+    ],
+    "age_vax_sum_mismatches": [],
+    "national_ir_recheck": [
+      {
+        "year": 2017,
+        "suspected_cases": 15104,
+        "bps_population": 261890900,
+        "pdf_population": 261890872,
+        "ir_pdf_table": 5.77,
+        "ir_recomputed_bps_per_100k": 5.7673,
+        "ir_recomputed_pdf_pop_per_100k": 5.7673
+      },
+      {
+        "year": 2018,
+        "suspected_cases": 8429,
+        "bps_population": 265015300,
+        "pdf_population": 265015313,
+        "ir_pdf_table": 3.18,
+        "ir_recomputed_bps_per_100k": 3.1806,
+        "ir_recomputed_pdf_pop_per_100k": 3.1806
+      },
+      {
+        "year": 2019,
+        "suspected_cases": 8819,
+        "bps_population": 268074599,
+        "pdf_population": null,
+        "ir_pdf_table": 3.29,
+        "ir_recomputed_bps_per_100k": 3.2898,
+        "ir_recomputed_pdf_pop_per_100k": NaN
+      },
+      {
+        "year": 2020,
+        "suspected_cases": 3382,
+        "bps_population": 270203900,
+        "pdf_population": null,
+        "ir_pdf_table": 1.25,
+        "ir_recomputed_bps_per_100k": 1.2516,
+        "ir_recomputed_pdf_pop_per_100k": NaN
+      },
+      {
+        "year": 2021,
+        "suspected_cases": 2931,
+        "bps_population": 272682500,
+        "pdf_population": null,
+        "ir_pdf_table": null,
+        "ir_recomputed_bps_per_100k": 1.0749,
+        "ir_recomputed_pdf_pop_per_100k": NaN
+      }
+    ],
+    "klb_lab_national_summary": [
+      {
+        "year": 2017,
+        "klb_events": 349,
+        "klb_cases_reported": 3056,
+        "klb_deaths": 14,
+        "serum_samples": 2106,
+        "measles_pos_cases": 1173,
+        "rubella_pos_cases": 555,
+        "mixed_pos_cases": 173,
+        "negative_cases": 113,
+        "pending_cases": 1036,
+        "sum_lab_classified_cases": 3050
+      },
+      {
+        "year": 2018,
+        "klb_events": 85,
+        "klb_cases_reported": 8429,
+        "klb_deaths": 0,
+        "serum_samples": 704,
+        "measles_pos_cases": 296,
+        "rubella_pos_cases": 350,
+        "mixed_pos_cases": 73,
+        "negative_cases": 51,
+        "pending_cases": 82,
+        "sum_lab_classified_cases": 852
+      },
+      {
+        "year": 2019,
+        "klb_events": 32,
+        "klb_cases_reported": 260,
+        "klb_deaths": 0,
+        "serum_samples": 184,
+        "measles_pos_cases": 54,
+        "rubella_pos_cases": 27,
+        "mixed_pos_cases": 19,
+        "negative_cases": 82,
+        "pending_cases": 48,
+        "sum_lab_classified_cases": 255
+      },
+      {
+        "year": 2020,
+        "klb_events": 6,
+        "klb_cases_reported": 51,
+        "klb_deaths": 0,
+        "serum_samples": 51,
+        "measles_pos_cases": 5,
+        "rubella_pos_cases": 11,
+        "mixed_pos_cases": 0,
+        "negative_cases": 35,
+        "pending_cases": 0,
+        "sum_lab_classified_cases": 51
+      },
+      {
+        "year": 2021,
+        "klb_events": 8,
+        "klb_cases_reported": 75,
+        "klb_deaths": 0,
+        "serum_samples": 73,
+        "measles_pos_cases": 4,
+        "rubella_pos_cases": 58,
+        "mixed_pos_cases": 6,
+        "negative_cases": 7,
+        "pending_cases": 0,
+        "sum_lab_classified_cases": 75
+      }
+    ],
+    "immunization_provincial_outliers_or_negative_do": [
+      {
+        "year": 2017,
+        "province_standard": "Jambi",
+        "mcv1_coverage_pct": 108.5,
+        "mcv2_coverage_pct": 82.1,
+        "bias_mcv_coverage_pct": 113.94,
+        "dropout_dpt1_mcv1_pct": 1.1
+      },
+      {
+        "year": 2017,
+        "province_standard": "Sumatera Selatan",
+        "mcv1_coverage_pct": 100.7,
+        "mcv2_coverage_pct": 49.2,
+        "bias_mcv_coverage_pct": 108.25,
+        "dropout_dpt1_mcv1_pct": 2.4
+      },
+      {
+        "year": 2017,
+        "province_standard": "Bengkulu",
+        "mcv1_coverage_pct": 96.0,
+        "mcv2_coverage_pct": 63.2,
+        "bias_mcv_coverage_pct": 101.89,
+        "dropout_dpt1_mcv1_pct": 3.8
+      },
+      {
+        "year": 2017,
+        "province_standard": "Lampung",
+        "mcv1_coverage_pct": 101.9,
+        "mcv2_coverage_pct": 67.9,
+        "bias_mcv_coverage_pct": 103.53,
+        "dropout_dpt1_mcv1_pct": -0.2
+      },
+      {
+        "year": 2017,
+        "province_standard": "Kepulauan Bangka Belitung",
+        "mcv1_coverage_pct": 93.4,
+        "mcv2_coverage_pct": 52.9,
+        "bias_mcv_coverage_pct": 111.44,
+        "dropout_dpt1_mcv1_pct": -0.7
+      },
+      {
+        "year": 2017,
+        "province_standard": "DKI Jakarta",
+        "mcv1_coverage_pct": 101.4,
+        "mcv2_coverage_pct": 75.5,
+        "bias_mcv_coverage_pct": 0.0,
+        "dropout_dpt1_mcv1_pct": 37.1
+      },
+      {
+        "year": 2017,
+        "province_standard": "DI Yogyakarta",
+        "mcv1_coverage_pct": 74.8,
+        "mcv2_coverage_pct": 56.9,
+        "bias_mcv_coverage_pct": 0.0,
+        "dropout_dpt1_mcv1_pct": -1.5
+      },
+      {
+        "year": 2017,
+        "province_standard": "Bali",
+        "mcv1_coverage_pct": 99.8,
+        "mcv2_coverage_pct": 81.8,
+        "bias_mcv_coverage_pct": 100.38,
+        "dropout_dpt1_mcv1_pct": 0.6
+      },
+      {
+        "year": 2017,
+        "province_standard": "Nusa Tenggara Barat",
+        "mcv1_coverage_pct": 103.3,
+        "mcv2_coverage_pct": 75.3,
+        "bias_mcv_coverage_pct": 95.35,
+        "dropout_dpt1_mcv1_pct": 1.6
+      },
+      {
+        "year": 2017,
+        "province_standard": "Kalimantan Barat",
+        "mcv1_coverage_pct": 87.4,
+        "mcv2_coverage_pct": 50.9,
+        "bias_mcv_coverage_pct": 111.75,
+        "dropout_dpt1_mcv1_pct": 3.8
+      },
+      {
+        "year": 2017,
+        "province_standard": "Kalimantan Tengah",
+        "mcv1_coverage_pct": 89.1,
+        "mcv2_coverage_pct": 43.7,
+        "bias_mcv_coverage_pct": 117.02,
+        "dropout_dpt1_mcv1_pct": 5.8
+      },
+      {
+        "year": 2017,
+        "province_standard": "Kalimantan Timur",
+        "mcv1_coverage_pct": 96.8,
+        "mcv2_coverage_pct": 54.8,
+        "bias_mcv_coverage_pct": 109.61,
+        "dropout_dpt1_mcv1_pct": 2.5
+      },
+      {
+        "year": 2017,
+        "province_standard": "Sulawesi Tengah",
+        "mcv1_coverage_pct": 91.0,
+        "mcv2_coverage_pct": 57.3,
+        "bias_mcv_coverage_pct": 100.55,
+        "dropout_dpt1_mcv1_pct": 1.8
+      },
+      {
+        "year": 2017,
+        "province_standard": "Gorontalo",
+        "mcv1_coverage_pct": 84.4,
+        "mcv2_coverage_pct": 49.7,
+        "bias_mcv_coverage_pct": 86.79,
+        "dropout_dpt1_mcv1_pct": -1.2
+      },
+      {
+        "year": 2017,
+        "province_standard": "Maluku Utara",
+        "mcv1_coverage_pct": 76.6,
+        "mcv2_coverage_pct": 35.9,
+        "bias_mcv_coverage_pct": 102.49,
+        "dropout_dpt1_mcv1_pct": 4.7
+      },
+      {
+        "year": 2017,
+        "province_standard": "Papua Barat",
+        "mcv1_coverage_pct": 85.5,
+        "mcv2_coverage_pct": 37.5,
+        "bias_mcv_coverage_pct": 101.25,
+        "dropout_dpt1_mcv1_pct": 2.1
+      },
+      {
+        "year": 2018,
+        "province_standard": "Jambi",
+        "mcv1_coverage_pct": 101.3,
+        "mcv2_coverage_pct": 84.4,
+        "bias_mcv_coverage_pct": 98.24,
+        "dropout_dpt1_mcv1_pct": 0.7
+      },
+      {
+        "year": 2018,
+        "province_standard": "Sumatera Selatan",
+        "mcv1_coverage_pct": 104.3,
+        "mcv2_coverage_pct": 94.14,
+        "bias_mcv_coverage_pct": 102.27,
+        "dropout_dpt1_mcv1_pct": -1.6
+      },
+      {
+        "year": 2018,
+        "province_standard": "Bengkulu",
+        "mcv1_coverage_pct": 93.1,
+        "mcv2_coverage_pct": 95.79,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -1.5
+      },
+      {
+        "year": 2018,
+        "province_standard": "Lampung",
+        "mcv1_coverage_pct": 100.5,
+        "mcv2_coverage_pct": 77.71,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -1.4
+      },
+      {
+        "year": 2018,
+        "province_standard": "Kepulauan Riau",
+        "mcv1_coverage_pct": 108.4,
+        "mcv2_coverage_pct": 90.21,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -8.9
+      },
+      {
+        "year": 2018,
+        "province_standard": "DKI Jakarta",
+        "mcv1_coverage_pct": 102.6,
+        "mcv2_coverage_pct": 112.86,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": 1.1
+      },
+      {
+        "year": 2018,
+        "province_standard": "Jawa Tengah",
+        "mcv1_coverage_pct": 103.5,
+        "mcv2_coverage_pct": 83.72,
+        "bias_mcv_coverage_pct": 104.13,
+        "dropout_dpt1_mcv1_pct": -2.2
+      },
+      {
+        "year": 2018,
+        "province_standard": "Bali",
+        "mcv1_coverage_pct": 100.4,
+        "mcv2_coverage_pct": 85.1,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": 1.6
+      },
+      {
+        "year": 2018,
+        "province_standard": "Nusa Tenggara Barat",
+        "mcv1_coverage_pct": 102.7,
+        "mcv2_coverage_pct": 72.77,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": 1.2
+      },
+      {
+        "year": 2018,
+        "province_standard": "Nusa Tenggara Timur",
+        "mcv1_coverage_pct": 57.1,
+        "mcv2_coverage_pct": 31.89,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -8.2
+      },
+      {
+        "year": 2018,
+        "province_standard": "Kalimantan Barat",
+        "mcv1_coverage_pct": 89.2,
+        "mcv2_coverage_pct": 61.15,
+        "bias_mcv_coverage_pct": 50.96,
+        "dropout_dpt1_mcv1_pct": -4.7
+      },
+      {
+        "year": 2018,
+        "province_standard": "Kalimantan Tengah",
+        "mcv1_coverage_pct": 100.2,
+        "mcv2_coverage_pct": 76.7,
+        "bias_mcv_coverage_pct": 42.63,
+        "dropout_dpt1_mcv1_pct": -12.8
+      },
+      {
+        "year": 2018,
+        "province_standard": "Kalimantan Selatan",
+        "mcv1_coverage_pct": 91.2,
+        "mcv2_coverage_pct": 57.6,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -2.8
+      },
+      {
+        "year": 2018,
+        "province_standard": "Sulawesi Utara",
+        "mcv1_coverage_pct": 96.0,
+        "mcv2_coverage_pct": 83.57,
+        "bias_mcv_coverage_pct": 77.58,
+        "dropout_dpt1_mcv1_pct": -0.8
+      },
+      {
+        "year": 2018,
+        "province_standard": "Sulawesi Tengah",
+        "mcv1_coverage_pct": 99.6,
+        "mcv2_coverage_pct": 71.98,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -9.4
+      },
+      {
+        "year": 2018,
+        "province_standard": "Sulawesi Selatan",
+        "mcv1_coverage_pct": 97.2,
+        "mcv2_coverage_pct": 79.95,
+        "bias_mcv_coverage_pct": NaN,
+        "dropout_dpt1_mcv1_pct": -4.2
+      },
+      {
+        "year": 2018,
+        "province_standard": "Gorontalo",
+        "mcv1_coverage_pct": 83.4,
+        "mcv2_coverage_pct": 46.27,
+        "bias_mcv_coverage_pct": 72.03,
+        "dropout_dpt1_mcv1_pct": -2.2
+      },
+      {
+        "year": 2018,
+        "province_standard": "Sulawesi Barat",
+        "mcv1_coverage_pct": 83.3,
+        "mcv2_coverage_pct": 46.55,
+        "bias_mcv_coverage_pct": 11.79,
+        "dropout_dpt1_mcv1_pct": -8.6
+      },
+      {
+        "year": 2018,
+        "province_standard": "Papua Barat",
+        "mcv1_coverage_pct": 85.9,
+        "mcv2_coverage_pct": 266.0,
+        "bias_mcv_coverage_pct": 96.91,
+        "dropout_dpt1_mcv1_pct": -8.9
+      },
+      {
+        "year": 2019,
+        "province_standard": "Jambi",
+        "mcv1_coverage_pct": 104.0,
+        "mcv2_coverage_pct": 82.8,
+        "bias_mcv_coverage_pct": 105.27,
+        "dropout_dpt1_mcv1_pct": 1.4
+      },
+      {
+        "year": 2019,
+        "province_standard": "Sumatera Selatan",
+        "mcv1_coverage_pct": 103.3,
+        "mcv2_coverage_pct": 94.5,
+        "bias_mcv_coverage_pct": 100.84,
+        "dropout_dpt1_mcv1_pct": 1.8
+      },
+      {
+        "year": 2019,
+        "province_standard": "Kepulauan Bangka Belitung",
+        "mcv1_coverage_pct": 91.4,
+        "mcv2_coverage_pct": 52.2,
+        "bias_mcv_coverage_pct": 107.84,
+        "dropout_dpt1_mcv1_pct": 3.0
+      },
+      {
+        "year": 2019,
+        "province_standard": "DKI Jakarta",
+        "mcv1_coverage_pct": 98.7,
+        "mcv2_coverage_pct": 95.7,
+        "bias_mcv_coverage_pct": 80.79,
+        "dropout_dpt1_mcv1_pct": -0.1
+      },
+      {
+        "year": 2019,
+        "province_standard": "Jawa Barat",
+        "mcv1_coverage_pct": 101.7,
+        "mcv2_coverage_pct": 74.8,
+        "bias_mcv_coverage_pct": 93.48,
+        "dropout_dpt1_mcv1_pct": 2.5
+      },
+      {
+        "year": 2019,
+        "province_standard": "Jawa Tengah",
+        "mcv1_coverage_pct": 103.5,
+        "mcv2_coverage_pct": 86.5,
+        "bias_mcv_coverage_pct": 100.06,
+        "dropout_dpt1_mcv1_pct": 1.2
+      },
+      {
+        "year": 2019,
+        "province_standard": "DI Yogyakarta",
+        "mcv1_coverage_pct": 102.7,
+        "mcv2_coverage_pct": 97.8,
+        "bias_mcv_coverage_pct": 87.91,
+        "dropout_dpt1_mcv1_pct": 1.3
+      },
+      {
+        "year": 2019,
+        "province_standard": "Jawa Timur",
+        "mcv1_coverage_pct": 103.1,
+        "mcv2_coverage_pct": 91.2,
+        "bias_mcv_coverage_pct": 101.35,
+        "dropout_dpt1_mcv1_pct": 2.1
+      },
+      {
+        "year": 2019,
+        "province_standard": "Banten",
+        "mcv1_coverage_pct": 100.1,
+        "mcv2_coverage_pct": 77.5,
+        "bias_mcv_coverage_pct": 89.64,
+        "dropout_dpt1_mcv1_pct": 4.0
+      },
+      {
+        "year": 2019,
+        "province_standard": "Bali",
+        "mcv1_coverage_pct": 104.8,
+        "mcv2_coverage_pct": 76.5,
+        "bias_mcv_coverage_pct": 105.48,
+        "dropout_dpt1_mcv1_pct": 4.9
+      },
+      {
+        "year": 2019,
+        "province_standard": "Nusa Tenggara Barat",
+        "mcv1_coverage_pct": 104.3,
+        "mcv2_coverage_pct": 73.7,
+        "bias_mcv_coverage_pct": 98.29,
+        "dropout_dpt1_mcv1_pct": 2.5
+      },
+      {
+        "year": 2019,
+        "province_standard": "Kalimantan Tengah",
+        "mcv1_coverage_pct": 89.3,
+        "mcv2_coverage_pct": 53.5,
+        "bias_mcv_coverage_pct": 105.1,
+        "dropout_dpt1_mcv1_pct": 5.5
+      },
+      {
+        "year": 2019,
+        "province_standard": "Kalimantan Timur",
+        "mcv1_coverage_pct": 94.2,
+        "mcv2_coverage_pct": 58.4,
+        "bias_mcv_coverage_pct": 102.4,
+        "dropout_dpt1_mcv1_pct": 5.2
+      },
+      {
+        "year": 2020,
+        "province_standard": "DKI Jakarta",
+        "mcv1_coverage_pct": 79.6,
+        "mcv2_coverage_pct": 85.4,
+        "bias_mcv_coverage_pct": 35.8,
+        "dropout_dpt1_mcv1_pct": -8.2
+      },
+      {
+        "year": 2020,
+        "province_standard": "Jawa Tengah",
+        "mcv1_coverage_pct": 100.3,
+        "mcv2_coverage_pct": 82.5,
+        "bias_mcv_coverage_pct": 86.4,
+        "dropout_dpt1_mcv1_pct": 1.4
+      },
+      {
+        "year": 2020,
+        "province_standard": "Bali",
+        "mcv1_coverage_pct": 100.6,
+        "mcv2_coverage_pct": 80.2,
+        "bias_mcv_coverage_pct": 93.7,
+        "dropout_dpt1_mcv1_pct": 4.8
+      },
+      {
+        "year": 2021,
+        "province_standard": "Sumatera Utara",
+        "mcv1_coverage_pct": 86.6,
+        "mcv2_coverage_pct": 56.3,
+        "bias_mcv_coverage_pct": 38.4,
+        "dropout_dpt1_mcv1_pct": -1.9
+      },
+      {
+        "year": 2021,
+        "province_standard": "Jambi",
+        "mcv1_coverage_pct": 89.2,
+        "mcv2_coverage_pct": 62.5,
+        "bias_mcv_coverage_pct": 0.0,
+        "dropout_dpt1_mcv1_pct": -0.5
+      },
+      {
+        "year": 2021,
+        "province_standard": "Sumatera Selatan",
+        "mcv1_coverage_pct": 92.4,
+        "mcv2_coverage_pct": 100.3,
+        "bias_mcv_coverage_pct": 91.4,
+        "dropout_dpt1_mcv1_pct": -7.3
+      },
+      {
+        "year": 2021,
+        "province_standard": "Lampung",
+        "mcv1_coverage_pct": 96.8,
+        "mcv2_coverage_pct": 77.4,
+        "bias_mcv_coverage_pct": 0.0,
+        "dropout_dpt1_mcv1_pct": -8.1
+      },
+      {
+        "year": 2021,
+        "province_standard": "Kepulauan Bangka Belitung",
+        "mcv1_coverage_pct": 87.1,
+        "mcv2_coverage_pct": 50.7,
+        "bias_mcv_coverage_pct": 37.2,
+        "dropout_dpt1_mcv1_pct": -3.1
+      },
+      {
+        "year": 2021,
+        "province_standard": "Jawa Barat",
+        "mcv1_coverage_pct": 95.8,
+        "mcv2_coverage_pct": 65.3,
+        "bias_mcv_coverage_pct": 65.3,
+        "dropout_dpt1_mcv1_pct": -3.8
+      },
+      {
+        "year": 2021,
+        "province_standard": "Jawa Tengah",
+        "mcv1_coverage_pct": 91.0,
+        "mcv2_coverage_pct": 34.5,
+        "bias_mcv_coverage_pct": 47.9,
+        "dropout_dpt1_mcv1_pct": -4.0
+      },
+      {
+        "year": 2021,
+        "province_standard": "Jawa Timur",
+        "mcv1_coverage_pct": 88.2,
+        "mcv2_coverage_pct": 70.6,
+        "bias_mcv_coverage_pct": 79.0,
+        "dropout_dpt1_mcv1_pct": -6.3
+      },
+      {
+        "year": 2021,
+        "province_standard": "Bali",
+        "mcv1_coverage_pct": 98.9,
+        "mcv2_coverage_pct": 78.5,
+        "bias_mcv_coverage_pct": 102.6,
+        "dropout_dpt1_mcv1_pct": -0.2
+      },
+      {
+        "year": 2021,
+        "province_standard": "Nusa Tenggara Barat",
+        "mcv1_coverage_pct": 97.6,
+        "mcv2_coverage_pct": 64.1,
+        "bias_mcv_coverage_pct": 60.8,
+        "dropout_dpt1_mcv1_pct": -4.2
+      },
+      {
+        "year": 2021,
+        "province_standard": "Nusa Tenggara Timur",
+        "mcv1_coverage_pct": 74.7,
+        "mcv2_coverage_pct": 50.2,
+        "bias_mcv_coverage_pct": 84.4,
+        "dropout_dpt1_mcv1_pct": -1.0
+      },
+      {
+        "year": 2021,
+        "province_standard": "Sulawesi Utara",
+        "mcv1_coverage_pct": 84.3,
+        "mcv2_coverage_pct": 54.7,
+        "bias_mcv_coverage_pct": 0.0,
+        "dropout_dpt1_mcv1_pct": -1.0
+      },
+      {
+        "year": 2021,
+        "province_standard": "Sulawesi Selatan",
+        "mcv1_coverage_pct": 103.2,
+        "mcv2_coverage_pct": 68.2,
+        "bias_mcv_coverage_pct": 79.0,
+        "dropout_dpt1_mcv1_pct": -0.3
+      },
+      {
+        "year": 2021,
+        "province_standard": "Sulawesi Tenggara",
+        "mcv1_coverage_pct": 88.0,
+        "mcv2_coverage_pct": 48.8,
+        "bias_mcv_coverage_pct": 85.8,
+        "dropout_dpt1_mcv1_pct": -0.9
+      },
+      {
+        "year": 2021,
+        "province_standard": "Indonesia",
+        "mcv1_coverage_pct": 87.0,
+        "mcv2_coverage_pct": 58.5,
+        "bias_mcv_coverage_pct": 58.4,
+        "dropout_dpt1_mcv1_pct": -1.6
+      }
+    ],
+    "immunization_national_kemenkes_vs_wuenic": [
+      {
+        "year": 2017,
+        "mcv1_coverage_pct": 91.8,
+        "wuenic_mcv1_adm": 92.0,
+        "wuenic_mcv1_off": 90.0,
+        "wuenic_mcv1_est": 90.0,
+        "mcv2_coverage_pct": 62.6,
+        "wuenic_mcv2_adm": 63.0,
+        "wuenic_mcv2_off": NaN,
+        "wuenic_mcv2_est": 63.0,
+        "bias_mcv_coverage_pct": 96.19
+      },
+      {
+        "year": 2018,
+        "mcv1_coverage_pct": 92.0,
+        "wuenic_mcv1_adm": 92.0,
+        "wuenic_mcv1_off": 85.0,
+        "wuenic_mcv1_est": 89.0,
+        "mcv2_coverage_pct": 67.14,
+        "wuenic_mcv2_adm": 67.0,
+        "wuenic_mcv2_off": 52.0,
+        "wuenic_mcv2_est": 67.0,
+        "bias_mcv_coverage_pct": 44.99
+      },
+      {
+        "year": 2019,
+        "mcv1_coverage_pct": 95.1,
+        "wuenic_mcv1_adm": 95.0,
+        "wuenic_mcv1_off": 88.0,
+        "wuenic_mcv1_est": 88.0,
+        "mcv2_coverage_pct": 72.7,
+        "wuenic_mcv2_adm": 73.0,
+        "wuenic_mcv2_off": 71.0,
+        "wuenic_mcv2_est": 71.0,
+        "bias_mcv_coverage_pct": 89.4
+      },
+      {
+        "year": 2020,
+        "mcv1_coverage_pct": 86.2,
+        "wuenic_mcv1_adm": 86.0,
+        "wuenic_mcv1_off": 76.0,
+        "wuenic_mcv1_est": 76.0,
+        "mcv2_coverage_pct": 64.7,
+        "wuenic_mcv2_adm": 65.0,
+        "wuenic_mcv2_off": 49.0,
+        "wuenic_mcv2_est": 60.0,
+        "bias_mcv_coverage_pct": 46.4
+      },
+      {
+        "year": 2021,
+        "mcv1_coverage_pct": 87.0,
+        "wuenic_mcv1_adm": 87.0,
+        "wuenic_mcv1_off": 76.0,
+        "wuenic_mcv1_est": 72.0,
+        "mcv2_coverage_pct": 58.5,
+        "wuenic_mcv2_adm": 61.0,
+        "wuenic_mcv2_off": 58.0,
+        "wuenic_mcv2_est": 53.0,
+        "bias_mcv_coverage_pct": 58.4
+      }
+    ],
+    "immunization_sum_checks": [
+      {
+        "year": 2017,
+        "surv_inf_prov_sum": 4746438,
+        "surv_inf_nat": 4746438,
+        "mcv1_prov_sum": 4355288,
+        "mcv1_nat": 4355288,
+        "mcv2_prov_sum": 2986848,
+        "mcv2_nat": 2986848
+      },
+      {
+        "year": 2018,
+        "surv_inf_prov_sum": 4720024,
+        "surv_inf_nat": 4720024,
+        "mcv1_prov_sum": 4341862,
+        "mcv1_nat": 4341863,
+        "mcv2_prov_sum": 3186853,
+        "mcv2_nat": 3186853
+      },
+      {
+        "year": 2019,
+        "surv_inf_prov_sum": 4675206,
+        "surv_inf_nat": 4675206,
+        "mcv1_prov_sum": 4448141,
+        "mcv1_nat": 4448141,
+        "mcv2_prov_sum": 3416772,
+        "mcv2_nat": 3416773
+      },
+      {
+        "year": 2020,
+        "surv_inf_prov_sum": 4648746,
+        "surv_inf_nat": 4648746,
+        "mcv1_prov_sum": 4007742,
+        "mcv1_nat": 4007742,
+        "mcv2_prov_sum": 3027930,
+        "mcv2_nat": 3027930
+      },
+      {
+        "year": 2021,
+        "surv_inf_prov_sum": 4367228,
+        "surv_inf_nat": 4367228,
+        "mcv1_prov_sum": 3798887,
+        "mcv1_nat": 3798887,
+        "mcv2_prov_sum": 2722078,
+        "mcv2_nat": 2722078
+      }
+    ],
+    "national_60_months_count": 60,
+    "national_60_months_missing": 0
+  },
+  "sdg360_indonesia": {
+    "total_folders": 36,
+    "total_files": 168,
+    "relevance_breakdown": {
+      "Out of Measles Scope (NCD / Violence / Environment / Other Infectious)": 28,
+      "Indirect Health-System / Child-Health Context (Non-Measles)": 7,
+      "Contextual Benchmark (Non-Measles Vaccine: DTP3)": 1
+    },
+    "all_national_only": true,
+    "contains_measles_specific_indicator": false
+  }
+}

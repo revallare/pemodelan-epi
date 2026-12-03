@@ -205,6 +205,9 @@ Apabila laporan Stage 1B ini disetujui (`APPROVE`), tahap berikutnya yang direko
 
 ## 10. Approval Status
 
-**PENDING APPROVAL**
+**APPROVED** *(Disetujui secara eksplisit oleh peneliti pada 2026-12-02)*
 
-*(Menunggu perintah eksplisit peneliti: `APPROVE`, `REVISE`, `DISCUSS`, `REANALYZE`, atau `REJECT`. Agen berhenti di sini; **Stage 2 — Data Audit** dan Stage 3–8 tetap berstatus `LOCKED`.)*
+### Catatan Persetujuan & Cakupan Lanjutan
+- Peneliti menyetujui hasil **Stage 1B — Full Literature Review** (`01_LITERATURE_REVIEW/stage_1_report.md`, `01_LITERATURE_REVIEW/literature_matrix.csv`, `01_LITERATURE_REVIEW/screening_log.csv`).
+- **Keputusan ruang lingkup (`DEC-005`, `DEC-006`)**: Fokus wilayah utama studi ditetapkan pada tingkat **nasional Indonesia** berdasarkan inventaris data yang tersedia saat ini di `00_SOURCE_DATA/`.
+- *(Persetujuan Stage 1B ini **hanya** membuka izin **Stage 2 — Data Audit**. Stage 3–8 tetap berstatus `LOCKED`.)*

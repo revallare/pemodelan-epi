@@ -1,0 +1,580 @@
+{
+  "temporal_60m": {
+    "total_cases_2017_2021": 38665,
+    "overall_mean": 644.42,
+    "overall_median": 633.0,
+    "overall_iqr": 749.5,
+    "overall_min": {
+      "date": "2018-12",
+      "cases": 16
+    },
+    "overall_max": {
+      "date": "2017-01",
+      "cases": 2505
+    },
+    "regime_stats": {
+      "Pre-Java SIA (Jan–Sep 2017)": {
+        "n_months": 9,
+        "total_cases": 13614,
+        "mean": 1512.67,
+        "sd": 554.51,
+        "median": 1522.0,
+        "iqr": 868.0,
+        "min": 899,
+        "max": 2505,
+        "mean_ir_per_100k": 0.5776
+      },
+      "Post-Java/Pre-COVID (Oct 2017–Mar 2020)": {
+        "n_months": 30,
+        "total_cases": 21180,
+        "mean": 706.0,
+        "sd": 297.28,
+        "median": 711.0,
+        "iqr": 377.0,
+        "min": 16,
+        "max": 1432,
+        "mean_ir_per_100k": 0.2648
+      },
+      "COVID-19 Disruption (Apr 2020–Sep 2021)": {
+        "n_months": 18,
+        "total_cases": 2116,
+        "mean": 117.56,
+        "sd": 37.48,
+        "median": 108.0,
+        "iqr": 61.75,
+        "min": 65,
+        "max": 189,
+        "mean_ir_per_100k": 0.0433
+      },
+      "Late-2021 Resurgence Signal (Oct–Dec 2021)": {
+        "n_months": 3,
+        "total_cases": 1755,
+        "mean": 585.0,
+        "sd": 124.4,
+        "median": 610.0,
+        "iqr": 122.5,
+        "min": 450,
+        "max": 695,
+        "mean_ir_per_100k": 0.2145
+      }
+    },
+    "mann_whitney_precovid_vs_covid_disruption": {
+      "n_precovid": 39,
+      "median_precovid": 802.0,
+      "n_covid_disruption": 18,
+      "median_covid_disruption": 108.0,
+      "U_stat": 681.5,
+      "p_value": 1.4662050220795625e-08
+    },
+    "seasonality_2017_2019_ratio_to_annual_mean": {
+      "1": {
+        "mean": 1.773,
+        "min": 1.29,
+        "max": 2.039
+      },
+      "2": {
+        "mean": 1.457,
+        "min": 1.234,
+        "max": 1.626
+      },
+      "3": {
+        "mean": 1.443,
+        "min": 1.185,
+        "max": 1.636
+      },
+      "4": {
+        "mean": 1.26,
+        "min": 1.071,
+        "max": 1.436
+      },
+      "5": {
+        "mean": 1.034,
+        "min": 0.878,
+        "max": 1.209
+      },
+      "6": {
+        "mean": 0.604,
+        "min": 0.457,
+        "max": 0.787
+      },
+      "7": {
+        "mean": 0.783,
+        "min": 0.714,
+        "max": 0.845
+      },
+      "8": {
+        "mean": 0.954,
+        "min": 0.891,
+        "max": 1.005
+      },
+      "9": {
+        "mean": 0.993,
+        "min": 0.818,
+        "max": 1.142
+      },
+      "10": {
+        "mean": 0.835,
+        "min": 0.561,
+        "max": 1.23
+      },
+      "11": {
+        "mean": 0.569,
+        "min": 0.232,
+        "max": 1.072
+      },
+      "12": {
+        "mean": 0.296,
+        "min": 0.023,
+        "max": 0.645
+      }
+    },
+    "kruskal_wallis_seasonality_2017_2019": {
+      "H_stat": 28.111,
+      "p_value": 0.0031
+    },
+    "acf_60_months_lags_0_to_12": [
+      1.0,
+      0.76,
+      0.584,
+      0.445,
+      0.394,
+      0.34,
+      0.332,
+      0.267,
+      0.201,
+      0.13,
+      0.141,
+      0.189,
+      0.317
+    ],
+    "acf_39_precovid_lags_0_to_12": [
+      1.0,
+      0.634,
+      0.399,
+      0.233,
+      0.178,
+      0.136,
+      0.174,
+      0.097,
+      0.018,
+      -0.074,
+      -0.043,
+      0.064,
+      0.313
+    ],
+    "late_2021_log_linear_growth_jul_to_dec": {
+      "monthly_exp_growth_rate_per_month": 0.5112,
+      "doubling_time_months": 1.36,
+      "r_squared": 0.9467
+    }
+  },
+  "age_vax_and_lab": {
+    "age_distribution_pct": [
+      {
+        "year": 2017,
+        "<1 Tahun": 9.72,
+        "1–4 Tahun": 24.56,
+        "5–9 Tahun": 29.17,
+        "10–14 Tahun": 16.19,
+        ">14 Tahun": 20.35,
+        "Tidak Diketahui": 0.0,
+        "pct_vaccinated": 45.01
+      },
+      {
+        "year": 2018,
+        "<1 Tahun": 10.16,
+        "1–4 Tahun": 22.17,
+        "5–9 Tahun": 25.32,
+        "10–14 Tahun": 15.81,
+        ">14 Tahun": 18.12,
+        "Tidak Diketahui": 8.42,
+        "pct_vaccinated": 18.97
+      },
+      {
+        "year": 2019,
+        "<1 Tahun": 14.89,
+        "1–4 Tahun": 29.28,
+        "5–9 Tahun": 23.42,
+        "10–14 Tahun": 11.55,
+        ">14 Tahun": 18.66,
+        "Tidak Diketahui": 2.2,
+        "pct_vaccinated": 44.93
+      },
+      {
+        "year": 2020,
+        "<1 Tahun": 13.75,
+        "1–4 Tahun": 25.46,
+        "5–9 Tahun": 19.87,
+        "10–14 Tahun": 11.56,
+        ">14 Tahun": 28.0,
+        "Tidak Diketahui": 1.36,
+        "pct_vaccinated": 48.31
+      },
+      {
+        "year": 2021,
+        "<1 Tahun": 15.08,
+        "1–4 Tahun": 26.71,
+        "5–9 Tahun": 18.15,
+        "10–14 Tahun": 10.78,
+        ">14 Tahun": 29.27,
+        "Tidak Diketahui": 0.0,
+        "pct_vaccinated": 22.42
+      }
+    ],
+    "klb_lab_positivity_summary": [
+      {
+        "year": 2017,
+        "klb_events": 349,
+        "klb_cases_reported": 3056,
+        "serum_samples": 2106,
+        "measles_pos": 1173,
+        "rubella_pos": 555,
+        "mixed_pos": 173,
+        "negative": 113,
+        "pending_or_nospec": 1036,
+        "measles_plus_mixed_pct_of_classified": 44.1,
+        "measles_plus_mixed_pct_of_completed_lab": 66.8,
+        "rubella_pct_of_completed_lab": 27.6
+      },
+      {
+        "year": 2018,
+        "klb_events": 85,
+        "klb_cases_reported": 8429,
+        "serum_samples": 704,
+        "measles_pos": 296,
+        "rubella_pos": 350,
+        "mixed_pos": 73,
+        "negative": 51,
+        "pending_or_nospec": 82,
+        "measles_plus_mixed_pct_of_classified": 43.3,
+        "measles_plus_mixed_pct_of_completed_lab": 47.9,
+        "rubella_pct_of_completed_lab": 45.5
+      },
+      {
+        "year": 2019,
+        "klb_events": 32,
+        "klb_cases_reported": 260,
+        "serum_samples": 184,
+        "measles_pos": 54,
+        "rubella_pos": 27,
+        "mixed_pos": 19,
+        "negative": 82,
+        "pending_or_nospec": 73,
+        "measles_plus_mixed_pct_of_classified": 28.6,
+        "measles_plus_mixed_pct_of_completed_lab": 40.1,
+        "rubella_pct_of_completed_lab": 14.8
+      },
+      {
+        "year": 2020,
+        "klb_events": 6,
+        "klb_cases_reported": 51,
+        "serum_samples": 51,
+        "measles_pos": 5,
+        "rubella_pos": 11,
+        "mixed_pos": 0,
+        "negative": 35,
+        "pending_or_nospec": 0,
+        "measles_plus_mixed_pct_of_classified": 9.8,
+        "measles_plus_mixed_pct_of_completed_lab": 9.8,
+        "rubella_pct_of_completed_lab": 21.6
+      },
+      {
+        "year": 2021,
+        "klb_events": 8,
+        "klb_cases_reported": 75,
+        "serum_samples": 73,
+        "measles_pos": 4,
+        "rubella_pos": 58,
+        "mixed_pos": 6,
+        "negative": 7,
+        "pending_or_nospec": 0,
+        "measles_plus_mixed_pct_of_classified": 13.3,
+        "measles_plus_mixed_pct_of_completed_lab": 13.3,
+        "rubella_pct_of_completed_lab": 77.3
+      }
+    ]
+  },
+  "immunization_national": {
+    "wuenic_2014_2025_summary": [
+      {
+        "year": 2014,
+        "wuenic_mcv1_est_pct": 86.0,
+        "wuenic_mcv2_est_pct": 28.0,
+        "wuenic_mcv1_mcv2_gap_pp": 58.0,
+        "wuenic_mcv1_target95_gap_pp": 9.0,
+        "wuenic_mcv2_target95_gap_pp": 67.0,
+        "cohort_effective_protection_pct": 75.07,
+        "cohort_residual_susceptible_pct": 24.93,
+        "sdg360_dtp3_pct": 88.0
+      },
+      {
+        "year": 2015,
+        "wuenic_mcv1_est_pct": 87.0,
+        "wuenic_mcv2_est_pct": 31.0,
+        "wuenic_mcv1_mcv2_gap_pp": 56.0,
+        "wuenic_mcv1_target95_gap_pp": 8.0,
+        "wuenic_mcv2_target95_gap_pp": 64.0,
+        "cohort_effective_protection_pct": 76.21,
+        "cohort_residual_susceptible_pct": 23.79,
+        "sdg360_dtp3_pct": 84.0
+      },
+      {
+        "year": 2016,
+        "wuenic_mcv1_est_pct": 88.0,
+        "wuenic_mcv2_est_pct": 55.0,
+        "wuenic_mcv1_mcv2_gap_pp": 33.0,
+        "wuenic_mcv1_target95_gap_pp": 7.0,
+        "wuenic_mcv2_target95_gap_pp": 40.0,
+        "cohort_effective_protection_pct": 79.48,
+        "cohort_residual_susceptible_pct": 20.52,
+        "sdg360_dtp3_pct": 84.0
+      },
+      {
+        "year": 2017,
+        "wuenic_mcv1_est_pct": 90.0,
+        "wuenic_mcv2_est_pct": 63.0,
+        "wuenic_mcv1_mcv2_gap_pp": 27.0,
+        "wuenic_mcv1_target95_gap_pp": 5.0,
+        "wuenic_mcv2_target95_gap_pp": 32.0,
+        "cohort_effective_protection_pct": 81.96,
+        "cohort_residual_susceptible_pct": 18.04,
+        "sdg360_dtp3_pct": 85.0
+      },
+      {
+        "year": 2018,
+        "wuenic_mcv1_est_pct": 89.0,
+        "wuenic_mcv2_est_pct": 67.0,
+        "wuenic_mcv1_mcv2_gap_pp": 22.0,
+        "wuenic_mcv1_target95_gap_pp": 6.0,
+        "wuenic_mcv2_target95_gap_pp": 28.0,
+        "cohort_effective_protection_pct": 81.53,
+        "cohort_residual_susceptible_pct": 18.47,
+        "sdg360_dtp3_pct": 85.0
+      },
+      {
+        "year": 2019,
+        "wuenic_mcv1_est_pct": 88.0,
+        "wuenic_mcv2_est_pct": 71.0,
+        "wuenic_mcv1_mcv2_gap_pp": 17.0,
+        "wuenic_mcv1_target95_gap_pp": 7.0,
+        "wuenic_mcv2_target95_gap_pp": 24.0,
+        "cohort_effective_protection_pct": 81.09,
+        "cohort_residual_susceptible_pct": 18.91,
+        "sdg360_dtp3_pct": 85.0
+      },
+      {
+        "year": 2020,
+        "wuenic_mcv1_est_pct": 76.0,
+        "wuenic_mcv2_est_pct": 60.0,
+        "wuenic_mcv1_mcv2_gap_pp": 16.0,
+        "wuenic_mcv1_target95_gap_pp": 19.0,
+        "wuenic_mcv2_target95_gap_pp": 35.0,
+        "cohort_effective_protection_pct": 69.9,
+        "cohort_residual_susceptible_pct": 30.1,
+        "sdg360_dtp3_pct": 77.0
+      },
+      {
+        "year": 2021,
+        "wuenic_mcv1_est_pct": 72.0,
+        "wuenic_mcv2_est_pct": 53.0,
+        "wuenic_mcv1_mcv2_gap_pp": 19.0,
+        "wuenic_mcv1_target95_gap_pp": 23.0,
+        "wuenic_mcv2_target95_gap_pp": 42.0,
+        "cohort_effective_protection_pct": 65.83,
+        "cohort_residual_susceptible_pct": 34.17,
+        "sdg360_dtp3_pct": 67.0
+      },
+      {
+        "year": 2022,
+        "wuenic_mcv1_est_pct": 92.0,
+        "wuenic_mcv2_est_pct": 71.0,
+        "wuenic_mcv1_mcv2_gap_pp": 21.0,
+        "wuenic_mcv1_target95_gap_pp": 3.0,
+        "wuenic_mcv2_target95_gap_pp": 24.0,
+        "cohort_effective_protection_pct": 84.45,
+        "cohort_residual_susceptible_pct": 15.55,
+        "sdg360_dtp3_pct": 91.0
+      },
+      {
+        "year": 2023,
+        "wuenic_mcv1_est_pct": 82.0,
+        "wuenic_mcv2_est_pct": 69.0,
+        "wuenic_mcv1_mcv2_gap_pp": 13.0,
+        "wuenic_mcv1_target95_gap_pp": 13.0,
+        "wuenic_mcv2_target95_gap_pp": 26.0,
+        "cohort_effective_protection_pct": 75.85,
+        "cohort_residual_susceptible_pct": 24.15,
+        "sdg360_dtp3_pct": 83.0
+      },
+      {
+        "year": 2024,
+        "wuenic_mcv1_est_pct": 85.0,
+        "wuenic_mcv2_est_pct": 82.0,
+        "wuenic_mcv1_mcv2_gap_pp": 3.0,
+        "wuenic_mcv1_target95_gap_pp": 10.0,
+        "wuenic_mcv2_target95_gap_pp": 13.0,
+        "cohort_effective_protection_pct": 79.68,
+        "cohort_residual_susceptible_pct": 20.32,
+        "sdg360_dtp3_pct": 78.0
+      },
+      {
+        "year": 2025,
+        "wuenic_mcv1_est_pct": 85.0,
+        "wuenic_mcv2_est_pct": 78.0,
+        "wuenic_mcv1_mcv2_gap_pp": 7.0,
+        "wuenic_mcv1_target95_gap_pp": 10.0,
+        "wuenic_mcv2_target95_gap_pp": 17.0,
+        "cohort_effective_protection_pct": 79.28,
+        "cohort_residual_susceptible_pct": 20.72,
+        "sdg360_dtp3_pct": NaN
+      }
+    ],
+    "kemenkes_vs_wuenic_gap_2017_2021": [
+      {
+        "year": 2017,
+        "kemkes_mcv1_adm_pct": 91.8,
+        "wuenic_mcv1_est_pct": 90.0,
+        "mcv1_adm_minus_wuenic": 1.8,
+        "kemkes_mcv2_adm_pct": 62.6,
+        "wuenic_mcv2_est_pct": 63.0,
+        "mcv2_adm_minus_wuenic": -0.4
+      },
+      {
+        "year": 2018,
+        "kemkes_mcv1_adm_pct": 92.0,
+        "wuenic_mcv1_est_pct": 89.0,
+        "mcv1_adm_minus_wuenic": 3.0,
+        "kemkes_mcv2_adm_pct": 67.14,
+        "wuenic_mcv2_est_pct": 67.0,
+        "mcv2_adm_minus_wuenic": 0.14
+      },
+      {
+        "year": 2019,
+        "kemkes_mcv1_adm_pct": 95.1,
+        "wuenic_mcv1_est_pct": 88.0,
+        "mcv1_adm_minus_wuenic": 7.1,
+        "kemkes_mcv2_adm_pct": 72.7,
+        "wuenic_mcv2_est_pct": 71.0,
+        "mcv2_adm_minus_wuenic": 1.7
+      },
+      {
+        "year": 2020,
+        "kemkes_mcv1_adm_pct": 86.2,
+        "wuenic_mcv1_est_pct": 76.0,
+        "mcv1_adm_minus_wuenic": 10.2,
+        "kemkes_mcv2_adm_pct": 64.7,
+        "wuenic_mcv2_est_pct": 60.0,
+        "mcv2_adm_minus_wuenic": 4.7
+      },
+      {
+        "year": 2021,
+        "kemkes_mcv1_adm_pct": 87.0,
+        "wuenic_mcv1_est_pct": 72.0,
+        "mcv1_adm_minus_wuenic": 15.0,
+        "kemkes_mcv2_adm_pct": 58.5,
+        "wuenic_mcv2_est_pct": 53.0,
+        "mcv2_adm_minus_wuenic": 5.5
+      }
+    ],
+    "spearman_wuenic_mcv1_vs_dtp3_2014_2024": {
+      "rho": 0.8318,
+      "p_value": 0.0015
+    }
+  },
+  "provincial_context": {
+    "yearly_spearman_coverage_vs_ir": {
+      "2017": {
+        "spearman_mcv1_vs_ir": {
+          "rho": -0.092,
+          "p_value": 0.6063
+        },
+        "spearman_mcv2_vs_ir": {
+          "rho": 0.029,
+          "p_value": 0.8706
+        },
+        "provinces_with_zero_cases": [
+          "Jawa Tengah",
+          "Bali",
+          "Nusa Tenggara Barat",
+          "Nusa Tenggara Timur",
+          "Kalimantan Selatan",
+          "Kalimantan Timur",
+          "Sulawesi Tengah",
+          "Maluku",
+          "Maluku Utara",
+          "Papua Barat"
+        ]
+      },
+      "2018": {
+        "spearman_mcv1_vs_ir": {
+          "rho": -0.019,
+          "p_value": 0.9133
+        },
+        "spearman_mcv2_vs_ir": {
+          "rho": 0.011,
+          "p_value": 0.9501
+        },
+        "provinces_with_zero_cases": [
+          "Sulawesi Tengah",
+          "Maluku Utara"
+        ]
+      },
+      "2019": {
+        "spearman_mcv1_vs_ir": {
+          "rho": 0.116,
+          "p_value": 0.5148
+        },
+        "spearman_mcv2_vs_ir": {
+          "rho": 0.229,
+          "p_value": 0.1932
+        },
+        "provinces_with_zero_cases": [
+          "Maluku Utara"
+        ]
+      },
+      "2020": {
+        "spearman_mcv1_vs_ir": {
+          "rho": -0.02,
+          "p_value": 0.9112
+        },
+        "spearman_mcv2_vs_ir": {
+          "rho": 0.086,
+          "p_value": 0.627
+        },
+        "provinces_with_zero_cases": [
+          "Bengkulu",
+          "Nusa Tenggara Timur",
+          "Kalimantan Barat",
+          "Kalimantan Tengah"
+        ]
+      },
+      "2021": {
+        "spearman_mcv1_vs_ir": {
+          "rho": 0.074,
+          "p_value": 0.6763
+        },
+        "spearman_mcv2_vs_ir": {
+          "rho": 0.164,
+          "p_value": 0.3541
+        },
+        "provinces_with_zero_cases": [
+          "Nusa Tenggara Timur",
+          "Kalimantan Tengah",
+          "Maluku"
+        ]
+      }
+    },
+    "top_10_provinces_by_5yr_mean_ir": {
+      "DI Yogyakarta": 21.34,
+      "Aceh": 13.23,
+      "Kalimantan Utara": 10.03,
+      "Papua": 8.81,
+      "DKI Jakarta": 8.06,
+      "Jambi": 7.59,
+      "Kepulauan Riau": 5.79,
+      "Kalimantan Tengah": 4.85,
+      "Kepulauan Bangka Belitung": 3.86,
+      "Sumatera Selatan": 3.63
+    }
+  }
+}
