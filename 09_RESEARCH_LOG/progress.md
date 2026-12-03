@@ -3,9 +3,9 @@
 ## Project Status
 
 - **Project**: Mathematical Modelling of Measles Transmission in Indonesia (`MEASLES-MATHEMATICAL-MODELLING`)
-- **Current Stage**: `STAGE_1B_FULL_LITERATURE_REVIEW` (Stage 1B — Full Literature Review)
+- **Current Stage**: `STAGE_2_DATA_AUDIT` (Stage 2 — Data Audit)
 - **Current Approval Status**: `PENDING APPROVAL`
-- **Next Unlocked Stage**: `None (Awaiting explicit approval of Stage 1B; Stage 2–8 remain LOCKED)`
+- **Next Unlocked Stage**: `None (Awaiting explicit approval of Stage 2; Stage 3–8 remain LOCKED)`
 
 ## Recognized Approval Gate Commands & Statuses
 
@@ -22,8 +22,8 @@
 | Stage | Name | Status | Unlocks on Approval | Report Path | Last Updated |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Stage 1A | Literature Review Protocol | APPROVED | Stage 1B | `01_LITERATURE_REVIEW/review_protocol.md` | 2026-12-02 |
-| Stage 1B | Full Literature Review | PENDING APPROVAL | Stage 2 | `01_LITERATURE_REVIEW/stage_1_report.md` | 2026-12-02 |
-| Stage 2 | Data Audit | LOCKED | Stage 3 | — | 2026-12-02 |
+| Stage 1B | Full Literature Review | APPROVED | Stage 2 | `01_LITERATURE_REVIEW/stage_1_report.md` | 2026-12-02 |
+| Stage 2 | Data Audit | PENDING APPROVAL | Stage 3 | `02_DATA_AUDIT/stage_2_report.md` | 2026-12-02 |
 | Stage 3 | Exploratory Data Analysis | LOCKED | Stage 4 | — | 2026-12-02 |
 | Stage 4 | Mathematical Model Development | LOCKED | Stage 5 | — | 2026-12-02 |
 | Stage 5 | Computational Implementation | LOCKED | Stage 6 | — | 2026-12-02 |
@@ -39,3 +39,4 @@
 - **2026-12-02**: Configuration refinement explicitly approved by researcher. Executed **Stage 1A — Literature Review Protocol** (read-only inventory of 3 Scopus `.bibtex` files = 224 raw / 203 unique records; drafted 10-section protocol report at `01_LITERATURE_REVIEW/review_protocol.md`). Stage 1A set to `PENDING APPROVAL`. Stage 1B and Stages 2–8 remain `LOCKED`.
 - **2026-12-02**: Researcher issued `APPROVE` for **Stage 1A — Literature Review Protocol** along with 4 protocol decisions (`DEC-001` to `DEC-004`). Recorded approval in `09_RESEARCH_LOG/approval_history.md` and `09_RESEARCH_LOG/decisions.md`. Unlocked **Stage 1B — Full Literature Review** ONLY; Stage 2–8 remain `LOCKED`. Waiting for separate explicit researcher command to execute Stage 1B.
 - **2026-12-02**: Researcher authorized **Stage 1B — Full Literature Review**. Screened 236 records (224 local Scopus BibTeX -> 203 unique + 12 targeted supplementary per `DEC-001`) in `01_LITERATURE_REVIEW/screening_log.csv`; compiled 18-column `01_LITERATURE_REVIEW/literature_matrix.csv` (40 verified OA core studies per `DEC-002`/`DEC-003`/`DEC-004` + 2 official WHO technical references); authored 10-section `01_LITERATURE_REVIEW/stage_1_report.md`. Set Stage 1B to `PENDING APPROVAL`; Stage 2–8 remain `LOCKED`.
+- **2026-12-02**: Researcher issued `APPROVE` for **Stage 1B — Full Literature Review** and authorized immediate execution of **Stage 2 — Data Audit** (`DEC-005`). Completed full read-only audit of all 188 files across `00_SOURCE_DATA/` (5 Profil Kesehatan Indonesia PDFs 2017–2021 yielding 60-month × 34-province suspected measles tables + provincial MCV1/MCV2; 10 BPS population CSVs 2017–2026; WHO `BB4567B_ALL_LATEST.csv` & WUENIC 2025 revision `wuenic_idn.pdf`; and `360_Indonesia/` verified with 0 measles/MCV files). Produced `02_DATA_AUDIT/dataset_inventory.csv`, `02_DATA_AUDIT/data_dictionary.md`, and 10-section `02_DATA_AUDIT/stage_2_report.md`. Set Stage 2 to `PENDING APPROVAL`; Stage 3–8 remain `LOCKED`.

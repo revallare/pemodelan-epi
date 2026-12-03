@@ -12,7 +12,7 @@ environment:
 
 workflow:
   approval_gate_mandatory: true
-  current_stage: "STAGE_1B_FULL_LITERATURE_REVIEW"
+  current_stage: "STAGE_2_DATA_AUDIT"
   current_approval_status: "PENDING APPROVAL"
   next_unlocked_stage: null
   recognized_commands:
@@ -47,8 +47,8 @@ directories:
     supplementary_360_indonesia:
       path: "00_SOURCE_DATA/360_Indonesia"
       classification: "supplementary"
-      review_status: "unreviewed"
-      research_relevance: "PENDING DATA AUDIT"
+      review_status: "audited"
+      research_relevance: "EXCLUDED FROM CORE MODELLING (CONTEXTUAL ONLY)"
       read_only: true
   literature_review: "01_LITERATURE_REVIEW"
   data_audit:
@@ -93,15 +93,16 @@ stages:
     parent_stage: "STAGE 1 — LITERATURE REVIEW"
     folder: "01_LITERATURE_REVIEW"
     expected_report: "01_LITERATURE_REVIEW/stage_1_report.md"
-    status: "PENDING APPROVAL"
+    status: "APPROVED"
     unlocked: true
     requires_approved: "stage_1a_literature_review_protocol"
     unlocks_on_approval: "stage_2_data_audit"
   stage_2_data_audit:
     name: "STAGE 2 — DATA AUDIT"
     folder: "02_DATA_AUDIT"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "02_DATA_AUDIT/stage_2_report.md"
+    status: "PENDING APPROVAL"
+    unlocked: true
     requires_approved: "stage_1b_full_literature_review"
     unlocks_on_approval: "stage_3_eda"
   stage_3_eda:
