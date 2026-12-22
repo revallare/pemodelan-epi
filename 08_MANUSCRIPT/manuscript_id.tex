@@ -1,0 +1,289 @@
+\documentclass[11pt,a4paper]{article}
+
+% ============================================================================
+% PACKAGES
+% ============================================================================
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\renewcommand{\figurename}{Gambar}
+\renewcommand{\tablename}{Tabel}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{setspace}
+\onehalfspacing
+\emergencystretch=1em
+
+% Matematika & Simbol
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{siunitx}
+
+% Tabel & Gambar
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{threeparttable}
+\usepackage{array}
+\usepackage{float}
+\usepackage{caption}
+\captionsetup{font=small,labelfont=bf}
+\captionsetup[table]{name=Tabel,position=above,skip=6pt}
+\captionsetup[figure]{name=Gambar,position=below,skip=6pt}
+
+% Diagram Kompartemen TikZ
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes.geometric,fit,backgrounds}
+
+% Referensi APA 7th Edition
+\usepackage{csquotes}
+\usepackage[backend=biber,style=apa,language=english,sorting=nyt]{biblatex}
+\addbibresource{references/references.bib}
+
+% Hyperlink & Header
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.5em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.5em}{}
+
+% ============================================================================
+% DOKUMEN UTAMA
+% ============================================================================
+\begin{document}
+
+% --- BLOK JUDUL & PENULIS (Sesuai Template Green Publisher) ---
+\begin{center}
+    {\Large\bfseries Pemodelan Matematis Transmisi Campak dan Kesenjangan Imunisasi di Indonesia dengan \textit{Seasonal Forcing}\par}
+    \vspace{1em}
+    {\normalsize
+        Mohamad Nur Rohman$^1$, Oktavian Adam Asmara$^1$, Reval Aulia Rahman Erlangga$^1$,\\
+        Wildan Pratama Faza$^1$, dan Firdaus Ruqsyam Ubaidillah$^1$\par
+    }
+    \vspace{0.6em}
+    {\small\itshape
+        $^1$Program Studi Matematika, Fakultas Matematika dan Ilmu Pengetahuan Alam,\\
+        Universitas Sebelas Maret, Surakarta 57126, Indonesia\par
+    }
+    \vspace{0.4em}
+    {\footnotesize
+        Pos-el: \href{mailto:nurrohman2084@student.uns.ac.id}{\texttt{nurrohman2084@student.uns.ac.id}}; \href{mailto:oktavianadam2024@student.uns.ac.id}{\texttt{oktavianadam2024@student.uns.ac.id}};\\
+        \href{mailto:revallare896@student.uns.ac.id}{\texttt{revallare896@student.uns.ac.id}}; \href{mailto:faza.p.wildan1618@student.uns.ac.id}{\texttt{faza.p.wildan1618@student.uns.ac.id}};\\
+        \href{mailto:ruqsyamfirdaus@student.uns.ac.id}{\texttt{ruqsyamfirdaus@student.uns.ac.id}}\par
+    }
+\end{center}
+
+\vspace{0.8em}
+\hrule
+\vspace{0.8em}
+
+% --- ABSTRAK (1 Paragraf, 150-250 kata, tanpa sitasi) ---
+\section*{Abstrak}
+\noindent
+Campak masih bersifat endemik di Indonesia akibat celah imunitas sub-nasional serta cakupan dua dosis vaksin campak yang belum optimal, sedangkan studi pemodelan terdahulu umumnya berfokus pada satu kota tanpa memodelkan ketidakpastian observasi surveilans. Penelitian ini bertujuan memodelkan dinamika transmisi campak nasional serta mengkuantifikasi angka reproduksi kontrol dan sensitivitas parameter berbasis data resmi tahun 2017--2021. Kami mengaudit deret waktu bulanan kasus suspek campak dari 34 provinsi yang ditautkan dengan data populasi dan estimasi cakupan imunisasi nasional, lalu membatasi kalibrasi pada rezim pra-pandemi selama 39 bulan (Januari 2017--Maret 2020) dengan menyensor artefak pelaporan Desember 2018. Tiga model kompartemen bertingkat dengan \textit{seasonal forcing}---SIR (\texttt{M1}), SEIR (\texttt{M2}), dan model dua-dosis $SV_1V_2EIR$ (\texttt{M3})---dibandingkan melalui proses observasi \textit{Negative Binomial} menggunakan estimasi \textit{maximum likelihood} \textit{multi-start}, validasi \textit{temporal holdout}, \textit{parametric bootstrap}, dan analisis sensitivitas global. Model SIR musiman (\texttt{M1}) meraih nilai AIC terendah (550,97) dengan konvergensi penuh, menghasilkan angka reproduksi dasar $R_0 = 10{,}34$ (95\% CI: 8,05--13,09), angka reproduksi kontrol $R_c = 1{,}91$ (95\% CI: 1,49--2,42), dan pengali observasi $\rho = 0{,}143$. Validasi \textit{holdout} mencapai cakupan empiris 93,33\% pada interval prediksi 95\%, sementara pada Aceh, DI Yogyakarta, dan DKI Jakarta nilai $R_c$ tetap berada di rentang 2,33--2,55. Cakupan vaksinasi dosis pertama dan laju transmisi menjadi determinan paling dominan terhadap $R_c$, sehingga penutupan kesenjangan imunisasi menuju target $\ge 95\%$ disertai penguatan surveilans laboratorium diperlukan untuk mencapai eliminasi campak.
+
+\vspace{0.5em}
+\noindent\textbf{Kata Kunci:} Campak; Pemodelan matematis; SIR musiman; Angka reproduksi kontrol; Cakupan vaksinasi
+
+\vspace{0.8em}
+\hrule
+\vspace{1em}
+
+% ============================================================================
+% 1. PENDAHULUAN
+% ============================================================================
+\section{Pendahuluan}
+
+Campak merupakan salah satu penyakit virus yang paling menular namun dapat dicegah dengan imunisasi, dengan angka reproduksi dasar intrinsik ($R_0$) yang tinggi sehingga memerlukan imunitas populasi $\ge 95\%$ melalui dua dosis vaksin campak (\textit{measles-containing vaccine}, MCV1 dan MCV2) untuk memutus transmisi endemik \parencite{plansrubio2020analytical,guerra2017basic,who2017measles}. Di Indonesia, MCV1 rutin diberikan pada usia 9 bulan---usia ketika interferensi antibodi maternal membatasi efektivitas lapangan vaksin hingga sekitar 84\%---sehingga dosis kedua (MCV2 pada usia 18--24 bulan dengan efektivitas dua-dosis $\approx 94{,}1\%$) menjadi krusial untuk mencapai kekebalan kelompok \parencite{uzicanin2011field,who2017measles}.
+
+Kajian epidemiologis mutakhir mendokumentasikan tantangan persisten dalam jalur eliminasi campak Indonesia, termasuk disparitas imunisasi antar-daerah, \textit{dropout} MCV1--MCV2, keraguan vaksin, serta lonjakan kasus pasca-pandemi pada tahun 2022 akibat disrupsi COVID-19 \parencite{chacko2023progress,ua2025measles,murphy2025vaccine}. Di sisi lain, evaluasi surveilans nasional menunjukkan bahwa pelaporan rutin mencatat kasus \textit{suspek} klinis (demam dan ruam) alih-alih infeksi terkonfirmasi laboratorium, dengan proporsi pengujian laboratorium yang rendah (16\%--37\%), ko-sirkulasi rubela yang tinggi, serta lemahnya pelaporan dari fasilitas kesehatan swasta \parencite{setiawaty2024retrospective,gusrina2024evaluation}.
+
+Model kompartemen matematis telah diterapkan untuk campak di Indonesia \parencite{fakhruddin2020investigation,aldila2025mathematical,rahmayani2021optimal,ainishafa2026svir}, namun masih terdapat empat kesenjangan metodologis: (i) studi terkalibrasi sebelumnya berfokus pada satu kota/kabupaten (misalnya Jakarta atau Sidoarjo) dibanding dinamika nasional yang dikontekstualisasikan lintas provinsi; (ii) sebagian besar studi persamaan diferensial biasa (ODE) di Indonesia menyamakan kasus terlapor langsung dengan prevalensi infeksius aktif $I(t)$ atau mencocokkan kurva kumulatif, yang terbukti membiaskan parameter dan menghasilkan interval kepercayaan semu \parencite{king2015avoidable}; (iii) belum tersedia seleksi model formal yang membandingkan struktur SIR, SEIR, dan $SV_1V_2EIR$ pada data surveilans Indonesia yang sama; serta (iv) ketidakpastian parameter dan identifiabilitas praktis \parencite{roosa2019assessing} jarang dikuantifikasi.
+
+Untuk menjawab kesenjangan tersebut, penelitian ini bertujuan mengaudit dan menganalisis 60 bulan data surveilans suspek campak provinsi (2017--2021) bersama data populasi Badan Pusat Statistik (BPS) dan estimasi imunisasi WUENIC revisi 2025, kemudian mengkalibrasi serta memvalidasi model kompartemen bertingkat dengan \textit{seasonal forcing} dan proses observasi insidensi \textit{Negative Binomial}.
+
+% ============================================================================
+% 2. METODE
+% ============================================================================
+\section{Metode}
+
+\subsection{Sumber Data dan Audit Kualitas}
+
+Jumlah kasus suspek campak bulanan per provinsi dan cakupan administratif MCV1/MCV2 provinsi tahun 2017--2021 (60 bulan berturut-turut di 34 provinsi) diekstrak dari Lampiran resmi \textit{Profil Kesehatan Indonesia} (2017--2021) Kementerian Kesehatan RI \parencite{kemenkes2018profil}, dengan verifikasi silang 100\% terhadap total baris provinsi dan kolom nasional. Denominator populasi provinsi dan nasional (2017--2026) diperoleh dari BPS \parencite{bps2017population}. Estimasi cakupan MCV1 dan MCV2 nasional terkalibrasi (2014--2025) diambil dari revisi WHO/UNICEF WUENIC 2025 \parencite{wuenic2026indonesia}.
+
+Audit data mengungkap tiga karakteristik kritis surveilans: (1) seluruh tabel bulanan merekam kasus \textit{suspek} klinis, dengan proporsi positif IgM campak pada sampel KLB menurun dari 55,7\% (2017) menjadi 29,3\% (2019) dan 5,5\% (2021, ketika 79,5\% sampel KLB positif rubela); (2) Desember 2018 ($n = 16$) merupakan artefak pemotongan kanan pelaporan akibat tanggal tarik data terlalu dini (10 Januari 2019); dan (3) kasus suspek turun 79,86\% sejak April 2020 akibat pengalihan tenaga surveilans ke COVID-19. Oleh karena itu, kalibrasi model dinamik dibatasi pada jendela pra-pandemi 39 bulan (Januari 2017--Maret 2020), dengan menyensor Desember 2018 dalam fungsi \textit{likelihood} ($n_{\text{obs}} = 38$).
+
+\subsection{Model Matematis dan \textit{Next-Generation Matrix}}
+
+Kami merumuskan tiga model deterministik berwaktu kontinu yang tersarang (satuan waktu: hari, $t$) dengan \textit{seasonal forcing} kosinus tahunan
+\begin{equation}
+    \beta(t) = \beta_0 \bigl[1 + \beta_1 \cos(\omega(t - \phi))\bigr],
+\end{equation}
+di mana $\omega = 2\pi / 365{,}25\ \text{rad/hari}$, dan laju pergantian demografis $\Lambda = \mu N_0$ dengan $\mu = 1 / (71{,}5 \times 365{,}25)\ \text{hari}^{-1}$.
+
+Pada model dua-dosis $SV_1V_2EIR$ (\texttt{M3}), rekrutmen kohort dibagi menjadi rentan tanpa vaksin $S$ ($1 - p_1$), penerima MCV1 saja $V_1$ ($p_1 - p_2$, kerentanan sisa $1 - \varepsilon_1$), dan penerima dua dosis MCV2 $V_2$ ($p_2$, kerentanan sisa $1 - \varepsilon_2$), dengan laju progresi laten $\sigma = 1/9\ \text{hari}^{-1}$ \parencite{lessler2009incubation,moss2017measles} dan laju pemulihan $\gamma = 1/8\ \text{hari}^{-1}$ \parencite{moss2017measles}. Penyederhanaan $V_1$ dan $V_2$ melalui imunisasi efektif $p_{\text{eff}} = \varepsilon_1 p_1 + (\varepsilon_2 - \varepsilon_1)p_2$ menghasilkan model SEIR musiman (\texttt{M2}), dan peniadaan kompartemen $E$ menghasilkan model SIR musiman (\texttt{M1}) sebagaimana diilustrasikan pada Gambar~\ref{fig:diagram_kompartemen}:
+\begin{align}
+    \frac{dS}{dt} &= \mu N_0 (1 - p_{\text{eff}}) - \beta(t)\frac{S I}{N_0} - \mu S, \label{eq:sir_s} \\
+    \frac{dI}{dt} &= \beta(t)\frac{S I}{N_0} - (\gamma + \mu)I, \label{eq:sir_i} \\
+    \frac{dR}{dt} &= \mu N_0 p_{\text{eff}} + \gamma I - \mu R. \label{eq:sir_r}
+\end{align}
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[
+        node distance=1.6cm and 1.8cm,
+        box/.style={rectangle, draw=black, thick, rounded corners=2pt, minimum width=1.4cm, minimum height=0.9cm, align=center, font=\small},
+        arr/.style={-{Stealth[length=2.2mm]}, thick}
+    ]
+        \node[box] (S) {$S$\\[-2pt]{\scriptsize Rentan}};
+        \node[box, right=2.4cm of S] (E) {$E$ {\scriptsize(\texttt{M2}/\texttt{M3})}\\[-2pt]{\scriptsize Laten}};
+        \node[box, right=2.4cm of E] (I) {$I$\\[-2pt]{\scriptsize Infeksius}};
+        \node[box, right=2.0cm of I] (R) {$R$\\[-2pt]{\scriptsize Pulih/Kebal}};
+
+        \draw[arr] ([xshift=-1.9cm]S.west) -- node[above, font=\scriptsize] {$\mu N_0(1-p_{\text{eff}})$} (S.west);
+        \draw[arr] (S.east) -- node[above, font=\scriptsize] {$\beta(t)\frac{SI}{N_0}$} (E.west);
+        \draw[arr] (E.east) -- node[above, font=\scriptsize] {$\sigma E$} (I.west);
+        \draw[arr] (I.east) -- node[above, font=\scriptsize] {$\gamma I$} (R.west);
+
+        % Pintasan M1 (SIR tanpa E)
+        \draw[arr, dashed] (S.north) to[bend left=22] node[above, font=\scriptsize] {\texttt{M1}: $\beta(t)\frac{SI}{N_0}$ (tanpa $E$)} (I.north);
+        % Imunisasi langsung ke R
+        \draw[arr] ([yshift=1.1cm]R.north) -- node[right, font=\scriptsize] {$\mu N_0 p_{\text{eff}}$} (R.north);
+
+        % Kematian alami
+        \draw[arr] (S.south) -- ++(0,-0.6) node[below, font=\scriptsize] {$\mu S$};
+        \draw[arr] (E.south) -- ++(0,-0.6) node[below, font=\scriptsize] {$\mu E$};
+        \draw[arr] (I.south) -- ++(0,-0.6) node[below, font=\scriptsize] {$\mu I$};
+        \draw[arr] (R.south) -- ++(0,-0.6) node[below, font=\scriptsize] {$\mu R$};
+    \end{tikzpicture}
+    \caption{Diagram transfer kompartemen tersarang untuk model \texttt{M1} (SIR musiman, panah putus-putus), \texttt{M2} (SEIR musiman), dan penyederhanaan dua-dosis \texttt{M3} ($SV_1V_2EIR$) melalui fraksi imunisasi efektif $p_{\text{eff}}$.}
+    \label{fig:diagram_kompartemen}
+\end{figure}
+
+Melalui \textit{Next-Generation Matrix} pada \textit{Disease-Free Equilibrium} otonom ($\bar{\beta} = \beta_0$), angka reproduksi intrinsik dan kontrol dirumuskan sebagai:
+\begin{equation}
+    R_0^{\text{SIR}} = \frac{\beta_0}{\gamma + \mu}, \qquad R_c = R_0^{\text{SIR}}\Bigl[1 - \varepsilon_1 p_1 - (\varepsilon_2 - \varepsilon_1)p_2\Bigr],
+\end{equation}
+dengan $R_0^{\text{SEIR}} = \frac{\beta_0 \sigma}{(\sigma+\mu)(\gamma+\mu)}$ untuk \texttt{M2} dan \texttt{M3}. Parameter biologis dan vaksin dijangkarkan dari literatur ($\varepsilon_1 = 0{,}840$, $\varepsilon_2 = 0{,}941$ \parencite{uzicanin2011field}; rata-rata WUENIC nasional 2017--2019 $p_1 = 0{,}890$, $p_2 = 0{,}670$ \parencite{wuenic2026indonesia}).
+
+\subsection{Model Observasi, Kalibrasi, Validasi, dan Analisis Sensitivitas}
+
+Ekspektasi kasus terlapor bulanan pada interval kalender $[t_{k-1}, t_k]$ dimodelkan sebagai
+\begin{equation}
+    \mu_{\text{obs}}(t_k) = \rho \int_{t_{k-1}}^{t_k} \text{insidensi}(t)\,dt,
+\end{equation}
+dengan $\rho \in (0, 1]$ sebagai pengali pelaporan-suspek efektif, yang dipadukan dengan \textit{likelihood} cacahan \textit{Negative Binomial} $C_{\text{obs}}(t_k) \sim \text{NegBin}(\mu_{\text{obs}}(t_k), \kappa)$. Tujuh parameter bebas $(\beta_0, \allowbreak \beta_1, \allowbreak \phi, \allowbreak \rho, \allowbreak \kappa, \allowbreak I(0), \allowbreak s_{\text{init\_mult}})$ diestimasi melalui optimasi \textit{multi-start} \texttt{L-BFGS-B}, lalu model dibandingkan dengan \textit{Akaike Information Criterion} (AIC) dan \textit{Bayesian Information Criterion} (BIC).
+
+Untuk model utama terpilih (\texttt{M1}), kami melaksanakan: (i) kalibrasi sensitivitas sub-nasional pada tiga provinsi kontras yang konsisten melapor (Aceh, DI Yogyakarta, DKI Jakarta); (ii) validasi \textit{temporal holdout} (latih: Januari 2017--Desember 2018; uji: Januari 2019--Maret 2020) menggunakan RMSE, MAE, sMAPE, dan cakupan interval prediksi (PI) 95\%; (iii) diagnosis residual Pearson (ACF lag-1 dan uji Ljung-Box); (iv) uji sensitivitas penyensoran Desember 2018; (v) \textit{parametric bootstrap} ($n = 40$) untuk interval kepercayaan 95\% dan kolinearitas parameter; serta (vi) indeks sensitivitas lokal ternormalisasi, \textit{Latin Hypercube Sampling--Partial Rank Correlation Coefficients} (LHS-PRCC) global ($n = 1.000$), dan proyeksi $R_c$ pada cakupan WUENIC 2017--2025.
+
+% ============================================================================
+% 3. HASIL
+% ============================================================================
+\section{Hasil}
+
+\subsection{Pola Epidemiologis dan Kesenjangan Imunisasi}
+
+Sepanjang Januari 2017 hingga Desember 2021, tercatat 38.665 kasus suspek campak secara nasional. Insidensi bulanan pra-COVID rata-rata mencapai 915,21 kasus/bulan (tanpa artefak Desember 2018), memuncak pada Januari--April (indeks musiman 1,24--1,59) dan mencapai lembah pada Juni (0,63), sebelum anjlok 79,86\% menjadi 184,33 kasus/bulan selama April 2020--Desember 2021 (Gambar~\ref{fig:fig1}). Standardisasi populasi mengungkap beban per kapita tertinggi di DI Yogyakarta (rata-rata IR 21,34/100.000), Aceh (13,23/100.000), dan Kalimantan Utara (10,03/100.000) (Gambar~\ref{fig:fig2}). Secara nasional, cakupan WUENIC MCV1 (72\%--92\%) dan MCV2 (53\%--82\%) selalu berada di bawah ambang 95\% WHO sepanjang 2014--2025, dengan rata-rata kesenjangan \textit{dropout} MCV1--MCV2 sebesar 20,2 poin persentase pada 2017--2021 (Gambar~\ref{fig:fig3}).
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig1_national_monthly_timeseries.png}
+    \caption{Deret waktu nasional kasus suspek campak bulanan di Indonesia (Januari 2017--Desember 2021), menyoroti artefak pemotongan Desember 2018 dan disrupsi surveilans COVID-19.}
+    \label{fig:fig1}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig2_provincial_ir_heatmap.png}
+    \caption{Laju insidensi (IR) suspek campak terstandar populasi (per 100.000 penduduk) di 34 provinsi Indonesia, 2017--2021.}
+    \label{fig:fig2}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig3_mcv1_mcv2_national_wuenic.png}
+    \caption{Cakupan MCV1 dan MCV2 nasional di Indonesia (2014--2025): estimasi WHO/UNICEF WUENIC revisi 2025 dibandingkan laporan administratif.}
+    \label{fig:fig3}
+\end{figure}
+
+\subsection{Perbandingan Model dan Estimasi Parameter}
+
+Perbandingan kinerja kalibrasi ketiga model nasional serta kalibrasi sub-nasional pada tiga provinsi kontras dirangkum pada Tabel~\ref{tab:perbandingan_model}. Model \texttt{M1} meraih nilai AIC dan BIC terendah ($\Delta\text{AIC} < 0{,}35$) serta konvergensi numerik penuh (Gambar~\ref{fig:fig4}). Di seluruh cakupan analisis, $R_c$ konsisten berada di atas 1 (1,91 nasional; 2,33--2,55 provinsi).
+
+\begin{table}[H]
+    \centering
+    \begin{threeparttable}
+        \caption{Perbandingan model kompartemen bertingkat nasional dan kalibrasi sensitivitas sub-nasional}
+        \label{tab:perbandingan_model}
+        \footnotesize
+        \setlength{\tabcolsep}{2.5pt}
+        \begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccccc@{}}
+            \toprule
+            \textbf{Model / Cakupan} & \textbf{Konv.} & \textbf{Log-Lik} & \textbf{AIC} & \textbf{BIC} & \textbf{RMSE} & $\boldsymbol{\rho}$ & $\boldsymbol{R_0}$ & $\boldsymbol{R_c}$ \\
+            \midrule
+            \textbf{\texttt{M1}: Seasonal SIR (Nasional)} & \textbf{Ya} & \textbf{-268,49} & \textbf{550,97} & \textbf{562,43} & \textbf{240,96} & \textbf{0,143} & \textbf{10,34} & \textbf{1,91} \\
+            \texttt{M2}: Seasonal SEIR (Nasional) & Tidak$^*$ & -268,65 & 551,31 & 562,77 & 243,78 & 0,199 & 13,01 & 2,40 \\
+            \texttt{M3}: Seasonal $SV_1V_2EIR$ (Nasional) & Tidak$^*$ & -268,57 & 551,14 & 562,61 & 248,82 & 0,585 & 12,97 & 2,40 \\
+            \midrule
+            \texttt{M1}: Aceh ($p_1=0{,}603, p_2=0{,}219$) & Ya & -202,37 & 418,73 & 430,19 & 48,95 & 0,033 & 5,41 & 2,55 \\
+            \texttt{M1}: DI Yogyakarta ($p_1=0{,}828, p_2=0{,}740$) & Tidak$^*$ & -192,41 & 398,82 & 410,29 & 33,50 & 0,693 & 10,53 & 2,42 \\
+            \texttt{M1}: DKI Jakarta ($p_1=0{,}990, p_2=0{,}947$) & Tidak$^*$ & -205,33 & 424,66 & 436,13 & 43,50 & 0,818 & 31,99$^{**}$ & 2,33 \\
+            \bottomrule
+        \end{tabular*}
+        \begin{tablenotes}[flushleft]
+            \footnotesize
+            \item $^*$Mencapai batas iterasi/batas domain optimasi. $^{**}$Nilai $R_0$ membesar akibat cakupan administratif mendekati 100\% yang memperkecil $S_{\text{eff}}$. Sumber: Hasil kalibrasi \textit{maximum likelihood} pada data surveilans Kemenkes RI (Januari 2017--Maret 2020).
+        \end{tablenotes}
+    \end{threeparttable}
+\end{table}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.92\textwidth]{figures/fig4_national_model_fit.png}
+    \caption{Kalibrasi model \texttt{M1} (Seasonal SIR, utama) serta pembanding \texttt{M2}/\texttt{M3} terhadap kasus suspek campak bulanan nasional pra-COVID (Januari 2017--Maret 2020).}
+    \label{fig:fig4}
+\end{figure}
+
+\subsection{Validasi, Ketidakpastian \textit{Bootstrap}, dan Analisis Sensitivitas}
+
+Pada validasi \textit{temporal holdout}, \texttt{M1} yang dilatih pada 2017--2018 ($R_c = 1{,}79$) memprediksi Januari 2019--Maret 2020 dengan RMSE = 249,48, MAE = 219,59, sMAPE = 33,11\%, dan cakupan 93,33\% pada 95\% PI \textit{Negative Binomial} (Gambar~\ref{fig:fig5}). Residual Pearson tidak menunjukkan autokorelasi lag-1 yang signifikan ($\text{ACF}_1 = 0{,}193$, Ljung-Box $p = 0{,}231$), meskipun autokorelasi lag menengah masih tersisa ($p = 0{,}010$ pada lag 3). Memasukkan artefak Desember 2018 tanpa penyensoran menurunkan parameter dispersi hingga setengahnya ($\kappa: 8{,}48 \to 4{,}19$) sementara $R_c$ tetap stabil (1,91 vs.\ 1,99).
+
+\textit{Parametric bootstrap} ($n = 40$) menghasilkan rentang ketidakpastian yang ketat untuk $R_c = 1{,}92$ (95\% CI: 1,49--2,42), $R_0 = 10{,}41$ (95\% CI: 8,05--13,09), dan $\rho = 0{,}141$ (95\% CI: 0,110--0,179). Analisis LHS-PRCC global ($n = 1.000$) menempatkan cakupan MCV1 $p_1$ ($\text{PRCC} = -0{,}959$) dan $\beta_0$ ($\text{PRCC} = +0{,}914$) sebagai penentu terkuat $R_c$, diikuti $\gamma$ ($-0{,}860$), $\varepsilon_2$ ($-0{,}699$), dan cakupan MCV2 $p_2$ ($-0{,}619$) (Gambar~\ref{fig:fig6}). Proyeksi cakupan WUENIC 2017--2025 menunjukkan $R_c$ melonjak hingga 3,11 (2020) dan 3,53 (2021) selama penurunan imunisasi pandemi, dan tetap berada pada 2,10--2,14 pada 2024--2025.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig5_holdout_and_residuals.png}
+    \caption{Prediksi \textit{out-of-sample temporal holdout} dengan interval prediksi 95\% \textit{Negative Binomial} (kiri) dan diagnosis residual Pearson (kanan).}
+    \label{fig:fig5}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.95\textwidth]{figures/fig6_sensitivity_and_wuenic_rc.png}
+    \caption{Diagram tornado sensitivitas global LHS-PRCC terhadap $R_c$ (kiri) dan kontur ambang $R_c < 1$ beserta lintasan WUENIC Indonesia 2017--2025 (kanan).}
+    \label{fig:fig6}
+\end{figure}
+
+% ============================================================================
+% 4. PEMBAHASAN
+% ============================================================================
+\section{Pembahasan}
+
+Temuan kami membuktikan bahwa transmisi campak di Indonesia bertahan secara persisten di atas ambang epidemi ($R_c \approx 1{,}91$; 95\% CI: 1,49--2,42) sebelum pandemi COVID-19, meskipun cakupan administratif nominal sering melampaui 90\%. Estimasi $R_0$ intrinsik sebesar 10,34 (95\% CI: 8,05--13,09) selaras dengan estimasi empiris negara berpenghasilan menengah ke bawah berbasis seroprevalensi \parencite{fu2026seroprevalence,guerra2017basic} dan sedikit di bawah estimasi SEIR ($\approx 13{,}0$) karena peniadaan masa laten $\sim 9$ hari memperpendek waktu generasi.
+
+Pengali observasi nasional yang rendah ($\rho \approx 0{,}143$) konsisten dengan bukti \textit{under-reporting} dalam surveilans Indonesia, termasuk pelaporan fasilitas kesehatan swasta yang belum lengkap dan rendahnya cakupan uji laboratorium \parencite{setiawaty2024retrospective,gusrina2024evaluation}. Karena data bulanan berupa kasus suspek klinis---dan proporsi positif rubela pada KLB meningkat dari 26,4\% (2017) menjadi 79,5\% (2021)---nilai $\rho$ merepresentasikan rasio neto antara \textit{under-reporting} campak sejati dan misklasifikasi rubela. Hal ini juga menjelaskan ketiadaan korelasi ekologis negatif antara cakupan administratif provinsi dan laju insidensi suspek terlapor: provinsi berkapasitas surveilans kuat (DI Yogyakarta, DKI Jakarta) mencatat deteksi tinggi ($\rho = 0{,}69\text{--}0{,}82$), sedangkan Aceh memadukan cakupan imunisasi rendah akibat keraguan vaksin \parencite{murphy2025vaccine} dengan \textit{under-reporting} berat ($\rho = 0{,}033$).
+
+Akhirnya, lonjakan proyeksi $R_c$ hingga 3,53 pada 2021 akibat penurunan cakupan WUENIC memberikan penjelasan mekanistik atas resurgensi campak Indonesia tahun 2022 \parencite{chacko2023progress}. Karena LHS-PRCC menegaskan MCV1 dan MCV2 sebagai pengungkit utama, menutup kesenjangan \textit{dropout} 20,2 poin persentase dan mencapai cakupan dua dosis $\ge 95\%$ secara merata di seluruh provinsi merupakan syarat mutlak untuk menekan $R_c < 1$.
+
+\subsection*{Keterbatasan}
+
+Keterbatasan utama penelitian ini meliputi penggunaan data suspek klinis alih-alih kasus terkonfirmasi IgM bulanan, asumsi pencampuran homogen tanpa struktur usia yang belum memisahkan kerentanan bayi usia $<9$ bulan \parencite{leung2025evaluating}, autokorelasi residual lag menengah pada \textit{seasonal forcing} satu harmonik, serta cakupan seri kasus terkalibrasi yang terbatas pada periode 2017--2021.
+
+% ============================================================================
+% 5. SIMPULAN
+% ============================================================================
+\section{Simpulan}
+
+Model SIR musiman yang parsimoni dengan proses observasi \textit{Negative Binomial} mampu merepresentasikan dinamika transmisi campak pra-pandemi di Indonesia ($R_c = 1{,}91$; 95\% CI: 1,49--2,42) dengan cakupan 95\% PI \textit{out-of-sample} sebesar 93,3\%. Celah imunitas persisten di bawah ambang dua dosis 95\% mempertahankan $R_c > 1$, menegaskan urgensi penguatan cakupan MCV1 dan MCV2 sekaligus surveilans berbasis konfirmasi laboratorium.
+
+% --- DAFTAR PUSTAKA (APA 7th Edition) ---
+{\emergencystretch=2em
+\printbibliography[title={Daftar Pustaka}]}
+
+\end{document}
