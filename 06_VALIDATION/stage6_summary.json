@@ -1,0 +1,161 @@
+{
+  "residual_diagnostics": {
+    "acf_lag1": 0.1931,
+    "ljung_box_pvals": {
+      "1": 0.2312,
+      "3": 0.0095,
+      "6": 0.0128
+    }
+  },
+  "temporal_holdout": {
+    "train_rc": 1.7938,
+    "train_r0": 9.7106,
+    "test_rmse": 249.48,
+    "test_mae": 219.59,
+    "test_smape_pct": 33.11,
+    "test_pi95_coverage_pct": 93.33
+  },
+  "dec_2018_censoring_sensitivity": {
+    "censored_R0": 10.3406,
+    "censored_Rc": 1.9102,
+    "censored_rho": 0.14286,
+    "uncensored_R0": 10.7606,
+    "uncensored_Rc": 1.9878,
+    "uncensored_rho": 0.23899,
+    "uncensored_kappa": 4.193
+  },
+  "bootstrap_95ci": {
+    "beta0": {
+      "median": 1.3011,
+      "ci95_low": 1.0068,
+      "ci95_high": 1.6367
+    },
+    "beta1": {
+      "median": 0.0281,
+      "ci95_low": 0.0153,
+      "ci95_high": 0.0456
+    },
+    "rho": {
+      "median": 0.1407,
+      "ci95_low": 0.1101,
+      "ci95_high": 0.1793
+    },
+    "kappa": {
+      "median": 9.946,
+      "ci95_low": 6.2918,
+      "ci95_high": 16.2506
+    },
+    "s_init_mult": {
+      "median": 0.5098,
+      "ci95_low": 0.4,
+      "ci95_high": 0.665
+    },
+    "R0": {
+      "median": 10.4056,
+      "ci95_low": 8.0517,
+      "ci95_high": 13.0899
+    },
+    "Rc": {
+      "median": 1.9222,
+      "ci95_low": 1.4874,
+      "ci95_high": 2.4181
+    }
+  },
+  "local_normalized_sensitivity_rc": {
+    "beta0": 1.0,
+    "gamma": -0.9997,
+    "mu": -0.0003,
+    "eps1": -1.0004,
+    "eps2": -3.4129,
+    "p1": -4.047,
+    "p2": -0.3663
+  },
+  "lhs_prcc": [
+    {
+      "parameter": "beta0",
+      "prcc": 0.9142,
+      "p_value": 0.0
+    },
+    {
+      "parameter": "gamma",
+      "prcc": -0.8595,
+      "p_value": 0.0
+    },
+    {
+      "parameter": "p1 (MCV1)",
+      "prcc": -0.9593,
+      "p_value": 0.0
+    },
+    {
+      "parameter": "p2 (MCV2)",
+      "prcc": -0.6187,
+      "p_value": 0.0
+    },
+    {
+      "parameter": "eps1 (VE1)",
+      "prcc": -0.4317,
+      "p_value": 0.0
+    },
+    {
+      "parameter": "eps2 (VE2)",
+      "prcc": -0.6988,
+      "p_value": 0.0
+    }
+  ],
+  "wuenic_2017_2025_rc": [
+    {
+      "year": 2017,
+      "mcv1_wuenic_pct": 90.0,
+      "mcv2_wuenic_pct": 63.0,
+      "Rc_projected": 1.865
+    },
+    {
+      "year": 2018,
+      "mcv1_wuenic_pct": 89.0,
+      "mcv2_wuenic_pct": 67.0,
+      "Rc_projected": 1.91
+    },
+    {
+      "year": 2019,
+      "mcv1_wuenic_pct": 88.0,
+      "mcv2_wuenic_pct": 71.0,
+      "Rc_projected": 1.955
+    },
+    {
+      "year": 2020,
+      "mcv1_wuenic_pct": 76.0,
+      "mcv2_wuenic_pct": 60.0,
+      "Rc_projected": 3.113
+    },
+    {
+      "year": 2021,
+      "mcv1_wuenic_pct": 72.0,
+      "mcv2_wuenic_pct": 53.0,
+      "Rc_projected": 3.533
+    },
+    {
+      "year": 2022,
+      "mcv1_wuenic_pct": 92.0,
+      "mcv2_wuenic_pct": 71.0,
+      "Rc_projected": 1.608
+    },
+    {
+      "year": 2023,
+      "mcv1_wuenic_pct": 82.0,
+      "mcv2_wuenic_pct": 69.0,
+      "Rc_projected": 2.497
+    },
+    {
+      "year": 2024,
+      "mcv1_wuenic_pct": 85.0,
+      "mcv2_wuenic_pct": 82.0,
+      "Rc_projected": 2.101
+    },
+    {
+      "year": 2025,
+      "mcv1_wuenic_pct": 85.0,
+      "mcv2_wuenic_pct": 78.0,
+      "Rc_projected": 2.143
+    }
+  ]
+}

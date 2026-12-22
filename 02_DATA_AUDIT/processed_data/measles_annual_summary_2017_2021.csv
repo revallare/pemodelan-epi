@@ -1,0 +1,6 @@
+year,suspected_cases_total,population_bps,ir_reported_kemenkes_per_100k,ir_recalculated_bps_per_100k,provinces_zero_cases,klb_lab_measles_pos,klb_lab_rubella_pos,klb_lab_serum_total,klb_measles_pos_pct,klb_rubella_pos_pct,quality_flag
+2017,15104,261890900.0,5.77,5.767,10,1173,555,2106,55.7,26.35,OK
+2018,8429,265015300.0,3.18,3.181,2,296,350,704,42.05,49.72,RIGHT_TRUNCATION_DEC_2018
+2019,8819,268074599.99999997,3.29,3.29,1,54,27,184,29.35,14.67,OK
+2020,3382,270203900.0,1.25,1.252,4,5,11,51,9.8,21.57,OK
+2021,2931,272682500.0,0.48,1.075,3,4,58,73,5.48,79.45,IR_DISCREPANCY_2021

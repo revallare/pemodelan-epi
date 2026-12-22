@@ -223,6 +223,6 @@ Apabila laporan audit data ini beserta 4 keputusan pada Bagian 7 disetujui (`APP
 
 ## 10. Approval Status
 
-**PENDING APPROVAL**
+**APPROVED**
 
-*(Menunggu perintah eksplisit peneliti: `APPROVE`, `REVISE`, `DISCUSS`, `REANALYZE`, atau `REJECT` beserta keputusan atas 4 poin di Bagian 7. Agen berhenti di sini; **Stage 3 — Exploratory Data Analysis** dan Stage 4–8 tetap berstatus `LOCKED`.)*
+*(Disetujui oleh peneliti pada 2026-12-22 beserta keputusan `DEC-006` s.d. `DEC-009`. **Stage 3 — Exploratory Data Analysis** kini berstatus `NOT STARTED (Unlocked)`; Stage 4–8 tetap `LOCKED`.)*

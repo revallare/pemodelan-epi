@@ -12,8 +12,8 @@ environment:
 
 workflow:
   approval_gate_mandatory: true
-  current_stage: "STAGE_2_DATA_AUDIT"
-  current_approval_status: "PENDING APPROVAL"
+  current_stage: "STAGE_8_MANUSCRIPT"
+  current_approval_status: "APPROVED"
   next_unlocked_stage: null
   recognized_commands:
     - "APPROVE"
@@ -101,49 +101,55 @@ stages:
     name: "STAGE 2 — DATA AUDIT"
     folder: "02_DATA_AUDIT"
     expected_report: "02_DATA_AUDIT/stage_2_report.md"
-    status: "PENDING APPROVAL"
+    status: "APPROVED"
     unlocked: true
     requires_approved: "stage_1b_full_literature_review"
     unlocks_on_approval: "stage_3_eda"
   stage_3_eda:
     name: "STAGE 3 — EXPLORATORY DATA ANALYSIS"
     folder: "03_EDA"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "03_EDA/stage_3_report.md"
+    status: "APPROVED"
+    unlocked: true
     requires_approved: "stage_2_data_audit"
     unlocks_on_approval: "stage_4_mathematical_model"
   stage_4_mathematical_model:
     name: "STAGE 4 — MATHEMATICAL MODEL DEVELOPMENT"
     folder: "04_MATHEMATICAL_MODEL"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "04_MATHEMATICAL_MODEL/stage_4_report.md"
+    status: "APPROVED"
+    unlocked: true
     requires_approved: "stage_3_eda"
     unlocks_on_approval: "stage_5_computational"
   stage_5_computational:
     name: "STAGE 5 — COMPUTATIONAL IMPLEMENTATION"
     folder: "05_COMPUTATIONAL"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "05_COMPUTATIONAL/stage_5_report.md"
+    status: "APPROVED"
+    unlocked: true
     requires_approved: "stage_4_mathematical_model"
     unlocks_on_approval: "stage_6_validation"
   stage_6_validation:
     name: "STAGE 6 — VALIDATION AND SENSITIVITY ANALYSIS"
     folder: "06_VALIDATION"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "06_VALIDATION/stage_6_report.md"
+    status: "APPROVED"
+    unlocked: true
     requires_approved: "stage_5_computational"
     unlocks_on_approval: "stage_7_discussion"
   stage_7_discussion:
     name: "STAGE 7 — DISCUSSION"
     folder: "07_DISCUSSION"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "07_DISCUSSION/stage_7_report.md"
+    status: "APPROVED"
+    unlocked: true
     requires_approved: "stage_6_validation"
     unlocks_on_approval: "stage_8_manuscript"
   stage_8_manuscript:
     name: "STAGE 8 — MANUSCRIPT DEVELOPMENT"
     folder: "08_MANUSCRIPT"
-    status: "LOCKED"
-    unlocked: false
+    expected_report: "08_MANUSCRIPT/stage_8_report.md"
+    status: "APPROVED"
+    unlocked: true
     requires_approved: "stage_7_discussion"
     unlocks_on_approval: null

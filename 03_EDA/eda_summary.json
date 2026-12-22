@@ -1,0 +1,498 @@
+{
+  "national_monthly": {
+    "total_months": 60,
+    "total_cases_2017_2021": 38665,
+    "pre_covid_months": 39,
+    "pre_covid_mean_with_dec18": 892.15,
+    "pre_covid_median_with_dec18": 802.0,
+    "pre_covid_mean_no_dec18": 915.21,
+    "pre_covid_median_no_dec18": 836.5,
+    "covid_months": 21,
+    "covid_mean": 184.33,
+    "covid_median": 118.0,
+    "pct_drop_mean_pre_to_covid": 79.86
+  },
+  "seasonality_pre_covid_no_dec18": [
+    {
+      "month": 1,
+      "month_name": "Jan",
+      "mean": 1451.25,
+      "median": 1190.0,
+      "seasonal_index": 1.586
+    },
+    {
+      "month": 2,
+      "month_name": "Feb",
+      "mean": 1221.5,
+      "median": 984.0,
+      "seasonal_index": 1.335
+    },
+    {
+      "month": 3,
+      "month_name": "Mar",
+      "mean": 1142.0,
+      "median": 1010.0,
+      "seasonal_index": 1.248
+    },
+    {
+      "month": 4,
+      "month_name": "Apr",
+      "mean": 1132.333,
+      "median": 1009.0,
+      "seasonal_index": 1.237
+    },
+    {
+      "month": 5,
+      "month_name": "Mei",
+      "mean": 960.0,
+      "median": 713.0,
+      "seasonal_index": 1.049
+    },
+    {
+      "month": 6,
+      "month_name": "Jun",
+      "mean": 576.333,
+      "median": 417.0,
+      "seasonal_index": 0.63
+    },
+    {
+      "month": 7,
+      "month_name": "Jul",
+      "mean": 691.667,
+      "median": 621.0,
+      "seasonal_index": 0.756
+    },
+    {
+      "month": 8,
+      "month_name": "Ags",
+      "mean": 845.667,
+      "median": 709.0,
+      "seasonal_index": 0.924
+    },
+    {
+      "month": 9,
+      "month_name": "Sep",
+      "mean": 860.0,
+      "median": 802.0,
+      "seasonal_index": 0.94
+    },
+    {
+      "month": 10,
+      "month_name": "Okt",
+      "mean": 704.0,
+      "median": 706.0,
+      "seasonal_index": 0.769
+    },
+    {
+      "month": 11,
+      "month_name": "Nov",
+      "mean": 486.0,
+      "median": 507.0,
+      "seasonal_index": 0.531
+    },
+    {
+      "month": 12,
+      "month_name": "Des",
+      "mean": 375.5,
+      "median": 375.5,
+      "seasonal_index": 0.41
+    }
+  ],
+  "annual_summary": [
+    {
+      "year": 2017,
+      "suspected_cases_total": 15104,
+      "population_bps": 261890900.0,
+      "ir_reported_kemenkes_per_100k": 5.77,
+      "ir_recalculated_bps_per_100k": 5.767,
+      "provinces_zero_cases": 10,
+      "klb_lab_measles_pos": 1173,
+      "klb_lab_rubella_pos": 555,
+      "klb_lab_serum_total": 2106,
+      "klb_measles_pos_pct": 55.7,
+      "klb_rubella_pos_pct": 26.35,
+      "quality_flag": "OK"
+    },
+    {
+      "year": 2018,
+      "suspected_cases_total": 8429,
+      "population_bps": 265015300.0,
+      "ir_reported_kemenkes_per_100k": 3.18,
+      "ir_recalculated_bps_per_100k": 3.181,
+      "provinces_zero_cases": 2,
+      "klb_lab_measles_pos": 296,
+      "klb_lab_rubella_pos": 350,
+      "klb_lab_serum_total": 704,
+      "klb_measles_pos_pct": 42.05,
+      "klb_rubella_pos_pct": 49.72,
+      "quality_flag": "RIGHT_TRUNCATION_DEC_2018"
+    },
+    {
+      "year": 2019,
+      "suspected_cases_total": 8819,
+      "population_bps": 268074599.99999997,
+      "ir_reported_kemenkes_per_100k": 3.29,
+      "ir_recalculated_bps_per_100k": 3.29,
+      "provinces_zero_cases": 1,
+      "klb_lab_measles_pos": 54,
+      "klb_lab_rubella_pos": 27,
+      "klb_lab_serum_total": 184,
+      "klb_measles_pos_pct": 29.35,
+      "klb_rubella_pos_pct": 14.67,
+      "quality_flag": "OK"
+    },
+    {
+      "year": 2020,
+      "suspected_cases_total": 3382,
+      "population_bps": 270203900.0,
+      "ir_reported_kemenkes_per_100k": 1.25,
+      "ir_recalculated_bps_per_100k": 1.252,
+      "provinces_zero_cases": 4,
+      "klb_lab_measles_pos": 5,
+      "klb_lab_rubella_pos": 11,
+      "klb_lab_serum_total": 51,
+      "klb_measles_pos_pct": 9.8,
+      "klb_rubella_pos_pct": 21.57,
+      "quality_flag": "OK"
+    },
+    {
+      "year": 2021,
+      "suspected_cases_total": 2931,
+      "population_bps": 272682500.0,
+      "ir_reported_kemenkes_per_100k": 0.48,
+      "ir_recalculated_bps_per_100k": 1.075,
+      "provinces_zero_cases": 3,
+      "klb_lab_measles_pos": 4,
+      "klb_lab_rubella_pos": 58,
+      "klb_lab_serum_total": 73,
+      "klb_measles_pos_pct": 5.48,
+      "klb_rubella_pos_pct": 79.45,
+      "quality_flag": "IR_DISCREPANCY_2021"
+    }
+  ],
+  "top_10_provinces_by_cases": [
+    {
+      "province": "Jawa Timur",
+      "total_cases_2017_2021": 5253,
+      "mean_ir_2017_2021": 2.658,
+      "years_zero_reported": 0,
+      "total_months_positive": 59,
+      "mean_mcv1_admin": 95.58,
+      "mean_mcv2_admin": 81.876,
+      "mean_ir_2017_2019": 3.954
+    },
+    {
+      "province": "DKI Jakarta",
+      "total_cases_2017_2021": 4232,
+      "mean_ir_2017_2021": 8.061,
+      "years_zero_reported": 0,
+      "total_months_positive": 56,
+      "mean_mcv1_admin": 89.1,
+      "mean_mcv2_admin": 91.792,
+      "mean_ir_2017_2019": 10.021
+    },
+    {
+      "province": "DI Yogyakarta",
+      "total_cases_2017_2021": 4022,
+      "mean_ir_2017_2021": 21.335,
+      "years_zero_reported": 0,
+      "total_months_positive": 58,
+      "mean_mcv1_admin": 88.24,
+      "mean_mcv2_admin": 80.988,
+      "mean_ir_2017_2019": 30.443
+    },
+    {
+      "province": "Aceh",
+      "total_cases_2017_2021": 3499,
+      "mean_ir_2017_2021": 13.227,
+      "years_zero_reported": 0,
+      "total_months_positive": 52,
+      "mean_mcv1_admin": 53.62,
+      "mean_mcv2_admin": 18.5,
+      "mean_ir_2017_2019": 20.079
+    },
+    {
+      "province": "Jawa Tengah",
+      "total_cases_2017_2021": 3208,
+      "mean_ir_2017_2021": 1.815,
+      "years_zero_reported": 1,
+      "total_months_positive": 46,
+      "mean_mcv1_admin": 99.06,
+      "mean_mcv2_admin": 70.204,
+      "mean_ir_2017_2019": 1.957
+    },
+    {
+      "province": "Jawa Barat",
+      "total_cases_2017_2021": 2533,
+      "mean_ir_2017_2021": 1.044,
+      "years_zero_reported": 0,
+      "total_months_positive": 60,
+      "mean_mcv1_admin": 94.78,
+      "mean_mcv2_admin": 67.072,
+      "mean_ir_2017_2019": 1.371
+    },
+    {
+      "province": "Sulawesi Selatan",
+      "total_cases_2017_2021": 1553,
+      "mean_ir_2017_2021": 3.528,
+      "years_zero_reported": 0,
+      "total_months_positive": 52,
+      "mean_mcv1_admin": 95.48,
+      "mean_mcv2_admin": 72.57,
+      "mean_ir_2017_2019": 4.961
+    },
+    {
+      "province": "Sumatera Selatan",
+      "total_cases_2017_2021": 1529,
+      "mean_ir_2017_2021": 3.635,
+      "years_zero_reported": 0,
+      "total_months_positive": 40,
+      "mean_mcv1_admin": 98.7,
+      "mean_mcv2_admin": 83.548,
+      "mean_ir_2017_2019": 5.399
+    },
+    {
+      "province": "Papua",
+      "total_cases_2017_2021": 1462,
+      "mean_ir_2017_2021": 8.808,
+      "years_zero_reported": 0,
+      "total_months_positive": 44,
+      "mean_mcv1_admin": 69.98,
+      "mean_mcv2_admin": 35.072,
+      "mean_ir_2017_2019": 14.202
+    },
+    {
+      "province": "Jambi",
+      "total_cases_2017_2021": 1345,
+      "mean_ir_2017_2021": 7.595,
+      "years_zero_reported": 0,
+      "total_months_positive": 45,
+      "mean_mcv1_admin": 97.94,
+      "mean_mcv2_admin": 75.06,
+      "mean_ir_2017_2019": 11.882
+    }
+  ],
+  "top_10_provinces_by_mean_ir_2017_2021": [
+    {
+      "province": "DI Yogyakarta",
+      "total_cases_2017_2021": 4022,
+      "mean_ir_2017_2021": 21.335,
+      "years_zero_reported": 0,
+      "total_months_positive": 58,
+      "mean_mcv1_admin": 88.24,
+      "mean_mcv2_admin": 80.988,
+      "mean_ir_2017_2019": 30.443
+    },
+    {
+      "province": "Aceh",
+      "total_cases_2017_2021": 3499,
+      "mean_ir_2017_2021": 13.227,
+      "years_zero_reported": 0,
+      "total_months_positive": 52,
+      "mean_mcv1_admin": 53.62,
+      "mean_mcv2_admin": 18.5,
+      "mean_ir_2017_2019": 20.079
+    },
+    {
+      "province": "Kalimantan Utara",
+      "total_cases_2017_2021": 359,
+      "mean_ir_2017_2021": 10.03,
+      "years_zero_reported": 0,
+      "total_months_positive": 32,
+      "mean_mcv1_admin": 71.72,
+      "mean_mcv2_admin": 42.306,
+      "mean_ir_2017_2019": 16.198
+    },
+    {
+      "province": "Papua",
+      "total_cases_2017_2021": 1462,
+      "mean_ir_2017_2021": 8.808,
+      "years_zero_reported": 0,
+      "total_months_positive": 44,
+      "mean_mcv1_admin": 69.98,
+      "mean_mcv2_admin": 35.072,
+      "mean_ir_2017_2019": 14.202
+    },
+    {
+      "province": "DKI Jakarta",
+      "total_cases_2017_2021": 4232,
+      "mean_ir_2017_2021": 8.061,
+      "years_zero_reported": 0,
+      "total_months_positive": 56,
+      "mean_mcv1_admin": 89.1,
+      "mean_mcv2_admin": 91.792,
+      "mean_ir_2017_2019": 10.021
+    },
+    {
+      "province": "Jambi",
+      "total_cases_2017_2021": 1345,
+      "mean_ir_2017_2021": 7.595,
+      "years_zero_reported": 0,
+      "total_months_positive": 45,
+      "mean_mcv1_admin": 97.94,
+      "mean_mcv2_admin": 75.06,
+      "mean_ir_2017_2019": 11.882
+    },
+    {
+      "province": "Kepulauan Riau",
+      "total_cases_2017_2021": 607,
+      "mean_ir_2017_2021": 5.791,
+      "years_zero_reported": 0,
+      "total_months_positive": 38,
+      "mean_mcv1_admin": 94.52,
+      "mean_mcv2_admin": 71.642,
+      "mean_ir_2017_2019": 9.459
+    },
+    {
+      "province": "Kalimantan Tengah",
+      "total_cases_2017_2021": 633,
+      "mean_ir_2017_2021": 4.848,
+      "years_zero_reported": 2,
+      "total_months_positive": 21,
+      "mean_mcv1_admin": 88.86,
+      "mean_mcv2_admin": 54.0,
+      "mean_ir_2017_2019": 8.081
+    },
+    {
+      "province": "Kepulauan Bangka Belitung",
+      "total_cases_2017_2021": 282,
+      "mean_ir_2017_2021": 3.858,
+      "years_zero_reported": 0,
+      "total_months_positive": 41,
+      "mean_mcv1_admin": 90.0,
+      "mean_mcv2_admin": 56.068,
+      "mean_ir_2017_2019": 4.448
+    },
+    {
+      "province": "Sumatera Selatan",
+      "total_cases_2017_2021": 1529,
+      "mean_ir_2017_2021": 3.635,
+      "years_zero_reported": 0,
+      "total_months_positive": 40,
+      "mean_mcv1_admin": 98.7,
+      "mean_mcv2_admin": 83.548,
+      "mean_ir_2017_2019": 5.399
+    }
+  ],
+  "consistent_provinces_count": 13,
+  "consistent_provinces_top10": [
+    {
+      "province": "Jawa Timur",
+      "total_cases_2017_2021": 5253,
+      "mean_ir_2017_2021": 2.658,
+      "years_zero_reported": 0,
+      "total_months_positive": 59,
+      "mean_mcv1_admin": 95.58,
+      "mean_mcv2_admin": 81.876,
+      "mean_ir_2017_2019": 3.954
+    },
+    {
+      "province": "DKI Jakarta",
+      "total_cases_2017_2021": 4232,
+      "mean_ir_2017_2021": 8.061,
+      "years_zero_reported": 0,
+      "total_months_positive": 56,
+      "mean_mcv1_admin": 89.1,
+      "mean_mcv2_admin": 91.792,
+      "mean_ir_2017_2019": 10.021
+    },
+    {
+      "province": "DI Yogyakarta",
+      "total_cases_2017_2021": 4022,
+      "mean_ir_2017_2021": 21.335,
+      "years_zero_reported": 0,
+      "total_months_positive": 58,
+      "mean_mcv1_admin": 88.24,
+      "mean_mcv2_admin": 80.988,
+      "mean_ir_2017_2019": 30.443
+    },
+    {
+      "province": "Aceh",
+      "total_cases_2017_2021": 3499,
+      "mean_ir_2017_2021": 13.227,
+      "years_zero_reported": 0,
+      "total_months_positive": 52,
+      "mean_mcv1_admin": 53.62,
+      "mean_mcv2_admin": 18.5,
+      "mean_ir_2017_2019": 20.079
+    },
+    {
+      "province": "Jawa Barat",
+      "total_cases_2017_2021": 2533,
+      "mean_ir_2017_2021": 1.044,
+      "years_zero_reported": 0,
+      "total_months_positive": 60,
+      "mean_mcv1_admin": 94.78,
+      "mean_mcv2_admin": 67.072,
+      "mean_ir_2017_2019": 1.371
+    },
+    {
+      "province": "Sulawesi Selatan",
+      "total_cases_2017_2021": 1553,
+      "mean_ir_2017_2021": 3.528,
+      "years_zero_reported": 0,
+      "total_months_positive": 52,
+      "mean_mcv1_admin": 95.48,
+      "mean_mcv2_admin": 72.57,
+      "mean_ir_2017_2019": 4.961
+    },
+    {
+      "province": "Sumatera Selatan",
+      "total_cases_2017_2021": 1529,
+      "mean_ir_2017_2021": 3.635,
+      "years_zero_reported": 0,
+      "total_months_positive": 40,
+      "mean_mcv1_admin": 98.7,
+      "mean_mcv2_admin": 83.548,
+      "mean_ir_2017_2019": 5.399
+    },
+    {
+      "province": "Papua",
+      "total_cases_2017_2021": 1462,
+      "mean_ir_2017_2021": 8.808,
+      "years_zero_reported": 0,
+      "total_months_positive": 44,
+      "mean_mcv1_admin": 69.98,
+      "mean_mcv2_admin": 35.072,
+      "mean_ir_2017_2019": 14.202
+    },
+    {
+      "province": "Jambi",
+      "total_cases_2017_2021": 1345,
+      "mean_ir_2017_2021": 7.595,
+      "years_zero_reported": 0,
+      "total_months_positive": 45,
+      "mean_mcv1_admin": 97.94,
+      "mean_mcv2_admin": 75.06,
+      "mean_ir_2017_2019": 11.882
+    },
+    {
+      "province": "Lampung",
+      "total_cases_2017_2021": 1257,
+      "mean_ir_2017_2021": 2.964,
+      "years_zero_reported": 0,
+      "total_months_positive": 55,
+      "mean_mcv1_admin": 98.1,
+      "mean_mcv2_admin": 75.882,
+      "mean_ir_2017_2019": 4.06
+    }
+  ],
+  "ecological_correlations_consistent_provs": {
+    "n_provinces": 21,
+    "spearman_mcv1_vs_ir_2017_2019": {
+      "rho": -0.1623,
+      "p_value": 0.482
+    },
+    "spearman_mcv2_vs_ir_2017_2019": {
+      "rho": 0.0169,
+      "p_value": 0.9421
+    }
+  },
+  "wuenic_national_summary": {
+    "mcv1_2017_2025_min": 72.0,
+    "mcv1_2017_2025_max": 92.0,
+    "mcv2_2017_2025_min": 53.0,
+    "mcv2_2017_2025_max": 82.0,
+    "mean_mcv1_mcv2_gap_2017_2021_pp": 20.2
+  }
+}
